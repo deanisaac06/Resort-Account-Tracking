@@ -79,7 +79,7 @@ There are two emails:
 | **Weekly report** | Mondays ~7am Pacific (sent by the hourly tracker) | A short AI-written strategy read on the week, a picture grid of the top 20 posts that beat their own account's normal by 3x+ (with history notes like "best since March"), any mega-viral posts, and the 10 biggest posts by views |
 | **Mega viral alert** | Within about an hour of detection (hourly tracker) | One email per post that hits 2M+ views **and** 10x the account's normal, or 5M+ views no matter what (100K+ likes and 10x for photos) |
 
-The mega thresholds are set to be rare: a few times a season across the whole industry. Posts that pass 300K views (or 8x normal) go on a watchlist and get re-checked every hour, so a post that's taking off is caught fast. Tune all of this under `mega` and `weekly` in `settings.json`.
+The mega thresholds are set to be rare: a few times a season across the whole industry. Posts under a week old that pass 300K views, or reach 8x normal with at least 100K views (10K likes for photos), go on a watchlist and get re-checked every hour, so a post that's taking off is caught fast. A post drops off once it's a week old or hasn't been seen in the account's latest posts for 2 days. Tune all of this under `mega` and `weekly` in `settings.json`.
 
 Setup:
 1. Turn on 2-step verification for a Gmail account, then create an **App password** (myaccount.google.com/apppasswords).

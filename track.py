@@ -101,7 +101,7 @@ def main():
     # 1) watchlist: accounts with a fast-climbing post from the last week, biggest first
     watch = []
     if not args.only:
-        climbing = sorted((p for p in state["posts"].values() if is_watch(p, settings.get("mega"))),
+        climbing = sorted((p for p in state["posts"].values() if is_watch(p, settings.get("mega"), now)),
                           key=lambda p: -p["value"])
         for p in climbing:
             if p["handle"] in by_handle and p["handle"] not in watch:

@@ -21,7 +21,10 @@
     "min_likes": 100000,
     "max_age_days": 30,
     "watch_views": 300000,
-    "watch_multiple": 8.0
+    "watch_multiple": 8.0,
+    "watch_min_views": 100000,
+    "watch_min_likes": 10000,
+    "watch_seen_days": 2
   },
   "weekly": {
     "lookback_days": 7,

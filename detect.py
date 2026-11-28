@@ -109,6 +109,9 @@ MEGA_DEFAULTS = {
     "max_age_days": 30,
     "watch_views": 300_000,     # posts climbing past this get re-checked every run
     "watch_multiple": 8.0,      # ...or posts already at this multiple
+    "watch_min_views": 100_000, # ...that also have this many views (or likes, for photos) - a hill at 8x its
+    "watch_min_likes": 10_000,  #    normal with 2K likes can't reach mega, so it isn't worth an hourly check
+    "watch_seen_days": 2,       # drop a post that hasn't been seen in the account's latest posts for this long
 }
 
 
@@ -157,8 +160,29 @@ def is_mega(p, settings=None):
     return p["value"] >= s["min_likes"] and mult >= s["min_multiple"]
 
 
-def is_watch(p, settings=None):
+def _age(p, now):
+    """The post's real age in days (from its timestamp), not the age stored the last time it was seen."""
+    try:
+        return (now - _parse_ts(p["timestamp"])).total_seconds() / 86400
+    except (KeyError, TypeError, ValueError):
+        return p.get("age_days", 99)
+
+
+def is_watch(p, settings=None, now=None):
     """Posts that are climbing fast enough to be worth re-checking every hour."""
     s = dict(MEGA_DEFAULTS, **(settings or {}))
-    return p.get("age_days", 99) <= 7 and (
-        (p["metric"] == "views" and p["value"] >= s["watch_views"]) or (p.get("multiple") or 0) >= s["watch_multiple"])
+    now = now or datetime.now(timezone.utc)
+    if _age(p, now) > 7:
+        return False
+    seen = p.get("last_seen")  # "2026-11-28 17:01 UTC" (track.py)
+    if seen:
+        try:
+            last = datetime.strptime(seen, "%Y-%m-%d %H:%M UTC").replace(tzinfo=timezone.utc)
+            if (now - last).total_seconds() > s["watch_seen_days"] * 86400:
+                return False  # it fell out of the account's latest posts: re-checking the account can't update it
+        except ValueError:
+            pass
+    if p["metric"] == "views" and p["value"] >= s["watch_views"]:
+        return True
+    floor = s["watch_min_views"] if p["metric"] == "views" else s["watch_min_likes"]
+    return (p.get("multiple") or 0) >= s["watch_multiple"] and p["value"] >= floor
