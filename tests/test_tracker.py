@@ -126,7 +126,24 @@ def test_mega_rules():
     huge = detect.score_posts([post(1, views=6_000_000)] + [post(i, views=1_500_000, days=i) for i in range(2, 10)], now=NOW)
     assert detect.is_mega(huge[0])                          # 5M+ always counts
     modest = detect.score_posts([post(1, views=900_000)] + base, now=NOW)
-    assert not detect.is_mega(modest[0]) and detect.is_watch(modest[0])  # climbing -> watchlist
+    assert not detect.is_mega(modest[0]) and detect.is_watch(modest[0], now=NOW)  # climbing -> watchlist
+
+
+def test_watchlist_uses_real_age_and_a_size_floor():
+    base = [post(i, views=30_000, days=i) for i in range(2, 10)]
+    climbing = detect.score_posts([post(1, views=900_000)] + base, now=NOW)[0]
+    assert detect.is_watch(climbing, now=NOW)
+    # same post 20 days later: its stored age_days still says 1, but it's too old to watch
+    assert not detect.is_watch(climbing, now=NOW + timedelta(days=20))
+    # not seen in the account's latest posts for 3 days: re-checking the account can't update it
+    stale = dict(climbing, last_seen=(NOW - timedelta(days=3)).strftime("%Y-%m-%d %H:%M UTC"))
+    assert not detect.is_watch(stale, now=NOW)
+    # a small hill at 15x its normal but only 2,000 likes can't go mega: not worth an hourly check
+    small = detect.score_posts([post(1, likes=2_000)] + [post(i, likes=130, days=i) for i in range(2, 10)], now=NOW)[0]
+    assert small["multiple"] >= 8 and not detect.is_watch(small, now=NOW)
+    # a photo at 10x with 15,000 likes still is
+    photo = detect.score_posts([post(1, likes=15_000)] + [post(i, likes=1_400, days=i) for i in range(2, 10)], now=NOW)[0]
+    assert detect.is_watch(photo, now=NOW)
 
 
 def test_mega_email_and_watchlist_end_to_end():
