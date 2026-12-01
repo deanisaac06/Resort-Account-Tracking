@@ -2893,11 +2893,11 @@
    "website": "https://www.patspeak.com/the-mountain/mountain-info/employment/"
   },
   "pcski": {
-   "followers": 209334,
-   "last_checked": "2026-12-01 08:23 UTC",
+   "followers": 209335,
+   "last_checked": "2026-12-01 09:23 UTC",
    "last_post": "2026-12-01",
    "median_likes": 2535,
-   "median_views": 73478,
+   "median_views": 73483,
    "posts_total": 3443,
    "status": "ok",
    "website": "https://sprout.link/pcski"
@@ -6501,16 +6501,16 @@
  },
  "cursor": 259,
  "last_run": {
-  "api_calls": 117,
-  "at": "2026-12-01 08:23 UTC",
-  "checked": 117,
+  "api_calls": 1,
+  "at": "2026-12-01 09:23 UTC",
+  "checked": 1,
   "new_hits": 0,
   "new_mega": 0,
-  "stopped": "near Meta's hourly quota ({'call_count': 48, 'total_cputime': 0, 'total_time': 85}) - continuing next run",
+  "stopped": "near Meta's hourly quota ({'call_count': 48, 'total_cputime': 0, 'total_time': 86}) - continuing next run",
   "usage": {
    "call_count": 48,
    "total_cputime": 0,
-   "total_time": 85
+   "total_time": 86
   },
   "watchlist": 6
  },
@@ -8704,14 +8704,14 @@
    "views": null
   },
   "17878008759638519": {
-   "age_days": 9.5,
+   "age_days": 9.6,
    "baseline": 2265,
    "caption": "What an incredible evening welcoming our community and guests aboard the brand-new Canyons Village Skyway!  The completion of the Skyway marks a major milestone in the multi-year transformation of the",
    "comments": 116,
    "first_seen": "2026-11-21 23:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 3395,
    "media_id": "17878008759638519",
    "media_type": "FEED",
@@ -14806,13 +14806,13 @@
   },
   "17901132828406034": {
    "age_days": 8.5,
-   "baseline": 61239,
+   "baseline": 61240,
    "caption": "Park City Mountain will open Wednesday, November 25! \u2744\ufe0f With 38 inches of snow over the past 5 days, our teams have been going all out to get the mountain ready to welcome skiers and riders back. Huge",
    "comments": 55,
    "first_seen": "2026-11-22 21:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 2805,
    "media_id": "17901132828406034",
    "media_type": "REELS",
@@ -14824,8 +14824,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-22T20:46:43+0000",
-   "value": 85718,
-   "views": 85718
+   "value": 85726,
+   "views": 85726
   },
   "17901149427405695": {
    "age_days": 6.4,
@@ -21514,15 +21514,15 @@
    "views": 53611
   },
   "17914420044571072": {
-   "age_days": 2.6,
-   "baseline": 85718,
+   "age_days": 2.7,
+   "baseline": 85726,
    "caption": "The tree is lit and the Holidays have officially arrived!  Thank you to everyone who joined us last night to celebrate. There's something special about this time of year in the mountains, and we're gr",
    "comments": 16,
    "first_seen": "2026-11-28 18:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
-   "likes": 1104,
+   "last_seen": "2026-12-01 09:23 UTC",
+   "likes": 1105,
    "media_id": "17914420044571072",
    "media_type": "REELS",
    "metric": "views",
@@ -21533,8 +21533,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-28T17:03:36+0000",
-   "value": 22991,
-   "views": 22991
+   "value": 23001,
+   "views": 23001
   },
   "17914451352282533": {
    "age_days": 27.8,
@@ -35457,14 +35457,14 @@
    "views": null
   },
   "17951130012357509": {
-   "age_days": 10.6,
-   "baseline": 61239,
+   "age_days": 10.7,
+   "baseline": 61240,
    "caption": "Still coming down and tracking more snow on the way!  Our teams are working around the clock to prep the mountain and we\u2019ll share a new Opening Day as soon as we\u2019re confident the mountain will be read",
    "comments": 43,
    "first_seen": "2026-11-21 08:24 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 3141,
    "media_id": "17951130012357509",
    "media_type": "REELS",
@@ -35477,8 +35477,8 @@
    "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/917404767_18653007625027697_3672906450356527919_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=DwTFXC8_OCcQ7kNvwHApYwD&_nc_oc=AdreyEpW74gStqeajOaZtdKy2OZ5xB4cWCncEKmmcU9jFo2Klx503v9M7s0OyhCKc4w&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vwccoqFEyWsZk30jZMLkkg&_nc_tpa=Q5bMBQLDiUaOM0_n0nSrLuqeqYqUBJOTknbN8DedapLLbJHXUfPk3hYNCPCXbIWBACzJK7fS4ZV8qwjedw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTL9f63ie9TIC-ZQ7sxEosPFU28aZLlK5CKClSHsQho8w&oe=6B0B6508",
    "tier": "Major",
    "timestamp": "2026-11-20T17:20:04+0000",
-   "value": 113538,
-   "views": 113538
+   "value": 113541,
+   "views": 113541
   },
   "17951185194066795": {
    "age_days": 12.6,
@@ -60761,15 +60761,15 @@
    "views": null
   },
   "18015001628766657": {
-   "age_days": 6.4,
-   "baseline": 61239,
+   "age_days": 6.5,
+   "baseline": 61240,
    "caption": "Kicking off this winter season with a bang! \ud83d\udca5  Our new Remote Avalanche Control Systems (RACS) officially made some noise yesterday during successful preseason testing.   Part of our continued investm",
    "comments": 303,
    "first_seen": "2026-11-25 00:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
-   "likes": 39166,
+   "last_seen": "2026-12-01 09:23 UTC",
+   "likes": 39172,
    "media_id": "18015001628766657",
    "media_type": "REELS",
    "metric": "views",
@@ -60778,11 +60778,11 @@
    "posted": "2026-11-24",
    "resort": "Park City Mountain",
    "state_prov": "UT",
-   "thumb": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/929220600_18654353128027697_2332242062938911750_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=DyB-lfyn-XMQ7kNvwF6i1TD&_nc_oc=AdpDELt3rZ_XhCZg8k_BWF8QBxYO-cfLxaGD1a9ReJzeqwGqBA5Wgi5LMhuGek_w8zg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PYCZ8ysgpTw3mqaoIdw04A&_nc_tpa=Q5bMBQINh6VpA57CpQlJ6j37AItpDWJW7aUKsl-HcY6q_JSgdjtZEdwx5ar7zs32dT_Ks1qel8GbsanVEQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQV8ckDOVEKuTrEwmCP7J76LYNmP8U_FGRaqrVRIeVrFZA&oe=6B145DAB",
+   "thumb": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/929220600_18654353128027697_2332242062938911750_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=TRyq6xPxdrwQ7kNvwGm6M9Z&_nc_oc=AdpoU9B-xXIuwDGT02Och-0gZWJtApwxAnQFCx-RUXDMCr7QbJtNWc6OyhjBdDWpXwY&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=D6htznAAXMHi6KdK_iIYkA&_nc_tpa=Q5bMBQIme8QpXzkVGWqn1AJrIcwxJQ8DaD7ZXaSj0moJb0YlkaZWCeAYHARp4viyeA2EoJ6Z1q_3ubaifA&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQWeWc3GzJBeL5A1xYho38prNqqKxDOURRXIoUaQtlgCew&oe=6B145DAB",
    "tier": "Major",
    "timestamp": "2026-11-24T22:30:38+0000",
-   "value": 1895843,
-   "views": 1895843,
+   "value": 1896093,
+   "views": 1896093,
    "viral": "31.0x the account's median views; over 500,000 views; 9.1 views per follower"
   },
   "18015145935003439": {
@@ -65061,15 +65061,15 @@
    "views": null
   },
   "18026571809714116": {
-   "age_days": 5.3,
+   "age_days": 5.4,
    "baseline": 2265,
    "caption": "And just like that, we\u2019re back! \u26f7\ufe0f\u2744\ufe0f   What an incredible Opening Day. Thank you to everyone who came out to celebrate, make some first turns and kick off another season at Park City Mountain. Here\u2019s ",
    "comments": 21,
    "first_seen": "2026-11-26 00:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
-   "likes": 4766,
+   "last_seen": "2026-12-01 09:23 UTC",
+   "likes": 4767,
    "media_id": "18026571809714116",
    "media_type": "FEED",
    "metric": "likes",
@@ -65080,7 +65080,7 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-26T00:14:44+0000",
-   "value": 4766,
+   "value": 4767,
    "views": null
   },
   "18026615255938263": {
@@ -71219,14 +71219,14 @@
    "views": 15691
   },
   "18045015911841839": {
-   "age_days": 11.6,
-   "baseline": 85718,
+   "age_days": 11.7,
+   "baseline": 85726,
    "caption": "Oh, it\u2019s coming DOWN. \u2744\ufe0f\u2744\ufe0f\u2744\ufe0f And there\u2019s even more snow on the way!",
    "comments": 37,
    "first_seen": "2026-11-21 08:24 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 2265,
    "media_id": "18045015911841839",
    "media_type": "REELS",
@@ -71238,8 +71238,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-19T17:15:26+0000",
-   "value": 61239,
-   "views": 61239
+   "value": 61240,
+   "views": 61240
   },
   "18045192647832203": {
    "age_days": 5.2,
@@ -93047,14 +93047,14 @@
    "views": 6827
   },
   "18100981856230224": {
-   "age_days": 7.3,
-   "baseline": 85718,
+   "age_days": 7.4,
+   "baseline": 85726,
    "caption": "We\u2019re kicking off ski season and the holidays all in one week!  Celebrate with us Friday at the Canyons Village Tree Lighting Ceremony, a favorite holiday tradition featuring live music, fireworks and",
    "comments": 27,
    "first_seen": "2026-11-24 08:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 1861,
    "media_id": "18100981856230224",
    "media_type": "REELS",
@@ -93066,8 +93066,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-24T00:01:38+0000",
-   "value": 59955,
-   "views": 59955
+   "value": 59962,
+   "views": 59962
   },
   "18101008325097359": {
    "age_days": 19.1,
@@ -147759,9 +147759,9 @@
    "caption": "There\u2019s a lot to be thankful for around here. The views. The turns. The people who make it all possible. And everyone who chooses to spend their time on this mountain with us.  Happy Thanksgiving from",
    "comments": 15,
    "first_seen": "2026-11-26 19:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 1422,
    "media_id": "18137241997739168",
    "media_type": "FEED",
@@ -149638,14 +149638,14 @@
   },
   "18138907018678389": {
    "age_days": 5.7,
-   "baseline": 61239,
+   "baseline": 61240,
    "caption": "Park City Mountain is OPEN!  Getting the mountain ready for Opening Day takes a lot of work. Good thing we know a guy.  Thanks shaunwhite for helping us kick off our Larger Than Life era! And a huge t",
    "comments": 206,
    "first_seen": "2026-11-25 16:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
-   "likes": 21461,
+   "last_seen": "2026-12-01 09:23 UTC",
+   "likes": 21463,
    "media_id": "18138907018678389",
    "media_type": "REELS",
    "metric": "views",
@@ -149654,11 +149654,11 @@
    "posted": "2026-11-25",
    "resort": "Park City Mountain",
    "state_prov": "UT",
-   "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932287797_18654541171027697_8471095010480736090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gjiSUoLQH6QQ7kNvwFP-mqO&_nc_oc=AdrbiqVLlA25iawdkb3pU6WIvJNuy-HpEMHEj-0qxQ5-mMBA1rnP2Vq5p8naZRwp6WU&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PYCZ8ysgpTw3mqaoIdw04A&_nc_tpa=Q5bMBQIy36lZSNXh45P5LVhSVyjVpjNJlVcdVWcmVZH_hRowUowz8iZbnK35by9aIgjgS8P9scDgmzSyrA&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQXhSJ7WBZhwXOAIPLQ4sapb5Jhed04kBX7_QnPqtI66ag&oe=6B146787",
+   "thumb": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/932287797_18654541171027697_8471095010480736090_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gjiSUoLQH6QQ7kNvwENhCw5&_nc_oc=AdprdDeBdN3VfIleudSI1HqFc3QWIaiQZWXgkavlJ9Pob-72SHO_l_lU_jiDH-fWosE&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=D6htznAAXMHi6KdK_iIYkA&_nc_tpa=Q5bMBQLW11K_NrgVLNSPUDB_oqV1AX7GO0X-EIEOzcUmnC_fWRjs_ihQPdMNJaR22iIl8zME6TyJXa0viw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQVUwtoWsE94O2TO-sX4VH6WsghlG2pf3mW3BHZjBpO2eg&oe=6B146787",
    "tier": "Major",
    "timestamp": "2026-11-25T16:01:30+0000",
-   "value": 369640,
-   "views": 369640,
+   "value": 369771,
+   "views": 369771,
    "viral": "6.0x the account's median views"
   },
   "18138920995731120": {
@@ -157094,13 +157094,13 @@
   },
   "18150441670579126": {
    "age_days": 1.6,
-   "baseline": 85718,
+   "baseline": 85726,
    "caption": "The Holiday Season is officially underway! Not sure what to get the young adult in your life? Look no further. \ud83c\udf81  Whether they're chasing powder mornings, park laps, or apr\u00e8s in Park City, now is the ",
    "comments": 8,
    "first_seen": "2026-11-29 19:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
+   "last_seen": "2026-12-01 09:23 UTC",
    "likes": 452,
    "media_id": "18150441670579126",
    "media_type": "REELS",
@@ -157112,8 +157112,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-11-29T18:43:04+0000",
-   "value": 20613,
-   "views": 20613
+   "value": 20631,
+   "views": 20631
   },
   "18150552685574173": {
    "age_days": 12.3,
@@ -171196,15 +171196,15 @@
    "views": 25837
   },
   "18203390182387171": {
-   "age_days": 0.3,
+   "age_days": 0.4,
    "baseline": 2805,
    "caption": "Winter plans? We\u2019ve got a few ideas.  From holiday traditions and torchlight parades to The Snow League, Peak to Plate, live music and more, there\u2019s a lot to look forward to this winter.  Save this on",
    "comments": 0,
    "first_seen": "2026-12-01 00:23 UTC",
-   "followers": 209334,
+   "followers": 209335,
    "handle": "pcski",
-   "last_seen": "2026-12-01 08:23 UTC",
-   "likes": 130,
+   "last_seen": "2026-12-01 09:23 UTC",
+   "likes": 133,
    "media_id": "18203390182387171",
    "media_type": "FEED",
    "metric": "likes",
@@ -171215,7 +171215,7 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-01T00:11:24+0000",
-   "value": 130,
+   "value": 133,
    "views": null
   },
   "18203435398330232": {
