@@ -14,7 +14,7 @@ Blue Mountain Resort,bluemtnresort,ON,Canada,Major,135027,2961,31940,265,2026-12
 Blue Mountain Resort,bluemtresort,PA,USA,Major,82634,3372,16621,56,2026-12-02,2026-12-03 12:23 UTC,ok
 Bogus Basin,bogusbasin,ID,USA,Major,77927,2849,53137,3748,2026-12-02,2026-12-03 12:23 UTC,ok
 Boston Mills / Brandywine,bmbw_av,OH,USA,Major,29093,2524,,321,2026-11-30,2026-12-03 12:23 UTC,ok
-Breckenridge Ski Resort,breckenridgemtn,CO,USA,Major,374277,4480,36611,830,2026-12-02,2026-12-03 13:23 UTC,ok
+Breckenridge Ski Resort,breckenridgemtn,CO,USA,Major,374268,4480,36650,830,2026-12-02,2026-12-03 14:23 UTC,ok
 Brian Head,brianheadresort,UT,USA,Major,42909,1099,11286,818,2026-12-02,2026-12-03 12:23 UTC,ok
 Bridger Bowl,bridgerbowl,MT,USA,Major,69347,2048,14540,122,2026-12-01,2026-12-03 12:23 UTC,ok
 Buck Hill,buckhill,MN,USA,Major,27856,5508,7245,159,2026-12-03,2026-12-03 12:23 UTC,ok
@@ -30,7 +30,7 @@ Heavenly,skiheavenly,NV,USA,Major,165841,2231,81573,1638,2026-12-03,2026-12-03 1
 Holiday Valley,holidayvalley,NY,USA,Major,71675,2907,15668,314,2026-12-01,2026-12-03 12:23 UTC,ok
 Jack Frost / Big Boulder,skijfbb,PA,USA,Major,24851,2141,2781,114,2026-11-25,2026-12-03 12:23 UTC,ok
 Jackson Hole,jacksonhole,WY,USA,Major,688025,5362,43998,1744,2026-12-02,2026-12-03 12:23 UTC,ok
-Keystone,keystoneresort,CO,USA,Major,225405,4578,126137,1092,2026-12-02,2026-12-03 13:23 UTC,ok
+Keystone,keystoneresort,CO,USA,Major,225406,4579,126660,1092,2026-12-03,2026-12-03 14:23 UTC,ok
 Killington,killingtonmtn,VT,USA,Major,219561,4710,43572,1382,2026-12-02,2026-12-03 12:23 UTC,ok
 Kimberley Alpine Resort,kimberleyalpineresort,BC,Canada,Major,18012,2928,16716,112,2026-12-02,2026-12-03 12:23 UTC,ok
 Kirkwood Mountain Resort,kirkwoodmtn,CA,USA,Major,97751,1602,72856,1518,2026-12-02,2026-12-03 12:23 UTC,ok
@@ -50,7 +50,7 @@ Mt. Holly,mthollyski,MI,USA,Major,11854,1162,46051,136,2026-11-30,2026-12-03 13:
 Mt. Hood Meadows,mthoodmeadows,OR,USA,Major,88512,3016,43266,484,2026-12-02,2026-12-03 13:23 UTC,ok
 Nashoba Valley,skinashoba,MA,USA,Major,17925,978,3008,20,2026-12-01,2026-12-03 13:23 UTC,ok
 Northstar California,northstar_california,CA,USA,Major,135657,2942,26952,1446,2026-12-02,2026-12-03 13:23 UTC,ok
-Okemo,okemomtn,VT,USA,Major,80295,1100,26709,724,2026-12-01,2026-12-03 13:23 UTC,ok
+Okemo,okemomtn,VT,USA,Major,80299,1100,26758,724,2026-12-01,2026-12-03 14:23 UTC,ok
 Palisades Tahoe,palisadestahoe,CA,USA,Major,276458,4607,58274,2618,2026-11-30,2026-12-03 13:23 UTC,ok
 Panorama Mountain Resort,panoramaresort,BC,Canada,Major,50873,1527,,405,2026-12-02,2026-12-03 13:23 UTC,ok
 Park City Mountain,pcski,UT,USA,Major,209455,3445,60376,1666,2026-12-02,2026-12-03 13:23 UTC,ok
@@ -69,7 +69,7 @@ Snowbasin,snowbasinresort,UT,USA,Major,101313,4558,25248,927,2026-12-02,2026-12-
 Snowbird,snowbird,UT,USA,Major,275930,3717,79967,1432,2026-12-01,2026-12-03 13:23 UTC,ok
 Snowshoe Mountain,snowshoemtn,WV,USA,Major,121122,2516,40072,1002,2026-12-02,2026-12-03 13:23 UTC,ok
 Sommet Saint-Sauveur,sommet_saint_sauveur,QC,Canada,Major,43020,2793,26612,506,2026-12-03,2026-12-03 13:23 UTC,ok
-Steamboat Ski Resort,steamboatresort,CO,USA,Major,180539,3733,64471,1442,2026-12-02,2026-12-03 13:23 UTC,ok
+Steamboat Ski Resort,steamboatresort,CO,USA,Major,180542,3733,64492,1443,2026-12-02,2026-12-03 14:23 UTC,ok
 Stevens Pass,stevenspass,WA,USA,Major,97482,1728,37595,1352,2026-12-02,2026-12-03 13:23 UTC,ok
 Stowe,stowemt,VT,USA,Major,147059,1444,47060,1148,2026-12-02,2026-12-03 13:23 UTC,ok
 Stratton,strattonresort,VT,USA,Major,109286,4790,27339,1227,2026-12-02,2026-12-03 13:23 UTC,ok
@@ -135,67 +135,67 @@ Brundage Mountain,brundagemtn,ID,USA,Mid,34579,3912,7243,106,2026-12-03,2026-12-
 Bryce Resort,bryce_resort,VA,USA,Mid,12836,1333,9742,90,2026-12-02,2026-12-03 13:23 UTC,ok
 Buena Vista,bvskiarea,MN,USA,Mid,1505,850,1314,66,2026-11-30,2026-12-03 13:23 UTC,ok
 Burke Mountain,burkemountainofficial,VT,USA,Mid,26872,2496,12906,92,2026-12-02,2026-12-03 13:23 UTC,ok
-Caberfae Peaks,caberfaepeaks,MI,USA,Mid,22917,1909,37582,318,2026-12-02,2026-12-03 13:23 UTC,ok
-Caledon Ski Club,caledonskiclub,ON,Canada,Mid,4332,813,6224,72,2026-11-25,2026-12-03 13:23 UTC,ok
-Camp Fortune,campfortune,QC,Canada,Mid,18285,2108,10254,256,2026-12-02,2026-12-03 07:23 UTC,ok
-Canaan Valley Resort,canaanresort,WV,USA,Mid,17299,2417,2984,29,2026-12-02,2026-12-03 07:23 UTC,ok
-Cannon Mountain,cannonmountain,NH,USA,Mid,46299,1370,,880,2026-12-02,2026-12-03 07:23 UTC,ok
-Cannonsburg,cannonsburg,MI,USA,Mid,,,,,,2026-12-03 07:23 UTC,unavailable: Invalid user id
-Canyon Ski Resort (Ski Red Deer),canyonskiresort,AB,Canada,Mid,14122,784,5457,134,2026-12-01,2026-12-03 07:23 UTC,ok
-Cascade Mountain,cascademountain,WI,USA,Mid,17921,615,25919,640,2026-11-30,2026-12-03 07:23 UTC,ok
-Cataloochee,cataloocheeskiarea,NC,USA,Mid,33721,476,50529,900,2026-11-29,2026-12-03 07:23 UTC,ok
-Catamount,catamountmtnresort,NY,USA,Mid,18199,1675,22044,104,2026-12-01,2026-12-03 08:23 UTC,ok
-Centre de Ski Le Relais,skirelais,QC,Canada,Mid,9999,462,35158,134,2026-12-02,2026-12-03 08:23 UTC,ok
-Chestnut Mountain Resort,chestnutmtn,IL,USA,Mid,16658,1035,49773,84,2026-12-02,2026-12-03 08:23 UTC,ok
-China Peak Mountain Resort,skichinapeak,CA,USA,Mid,41986,1600,76622,1174,2026-12-01,2026-12-03 08:23 UTC,ok
-Christie Mountain,christiemountain_wi,WI,USA,Mid,2539,779,,74,2026-12-02,2026-12-03 08:23 UTC,ok
-Crabbe Mountain,crabbemtn,NB,Canada,Mid,13683,1608,1945,41,2026-12-02,2026-12-03 08:23 UTC,ok
-Craigleith Ski Club,craigleithskiclub,ON,Canada,Mid,7181,620,6912,171,2026-11-13,2026-12-03 08:23 UTC,ok
-Cranmore,cranmoremountain,NH,USA,Mid,22171,2388,8000,100,2026-12-02,2026-12-03 08:23 UTC,ok
-Crotched Mountain,crotched_mountain,NH,USA,Mid,16444,536,2548,162,2026-12-03,2026-12-03 08:23 UTC,ok
-Crystal Mountain,crystalmountainmi,MI,USA,Mid,42374,3483,19730,296,2026-12-01,2026-12-03 08:23 UTC,ok
-Crystal Mountain,crystalmountain,WA,USA,Mid,126420,2694,78168,2112,2026-12-03,2026-12-03 08:23 UTC,ok
-Crystal Ridge,crystalridgeski,WI,USA,Mid,7494,911,8758,270,2026-12-02,2026-12-03 08:23 UTC,ok
-Cuchara Mountain Park,cucharamountainpark,CO,USA,Mid,3034,358,5464,148,2026-01-17,2026-12-03 08:23 UTC,ok
-Cypress Mountain,cypressmtn,BC,Canada,Mid,72079,2484,39556,393,2026-12-02,2026-12-03 08:23 UTC,ok
-Dagmar,skidagmar,ON,Canada,Mid,13670,1208,,296,2026-12-02,2026-12-03 08:23 UTC,ok
-Dartmouth Skiway,dartmouthskiway,NH,USA,Mid,5805,355,,160,2026-11-05,2026-12-03 08:23 UTC,ok
-Deer Mountain Village,deermountainvillage,SD,USA,Mid,3524,285,4288,57,2026-12-01,2026-12-03 08:23 UTC,ok
-Devil's Head,devilsheadresort,WI,USA,Mid,10185,913,2274,35,2026-11-30,2026-12-03 08:23 UTC,ok
-Diamond Peak,diamondpeak,NV,USA,Mid,22339,1811,7124,92,2026-12-03,2026-12-03 08:23 UTC,ok
-Discovery Ski Area,discoveryskiarea,MT,USA,Mid,18386,600,29479,976,2026-11-28,2026-12-03 08:23 UTC,ok
-Dodge Ridge,dodgeridge,CA,USA,Mid,35300,1247,44562,1212,2026-12-02,2026-12-03 08:23 UTC,ok
-Donner Ski Ranch,donnerskiranch,CA,USA,Mid,6596,572,20382,100,2026-11-27,2026-12-03 08:23 UTC,ok
-Eagle Point,skieaglepoint,UT,USA,Mid,22696,1523,12350,512,2026-11-30,2026-12-03 08:23 UTC,ok
-Eaglecrest Ski Area,skieaglecrest,AK,USA,Mid,17880,2010,6321,183,2026-12-02,2026-12-03 08:23 UTC,ok
-Eldora,eldoramtnresort,CO,USA,Mid,58828,2769,15912,448,2026-12-02,2026-12-03 08:23 UTC,ok
-Elk Mountain,elkmountainskiresort,PA,USA,Mid,398,9,1984,16,2025-11-19,2026-12-03 08:23 UTC,ok
-Fortress Mountain Resort,fortressmountainresort,AB,Canada,Mid,3984,156,4788,278,2026-03-14,2026-12-03 08:23 UTC,ok
-Georgian Peaks Club,georgianpeaks,ON,Canada,Mid,5931,878,5395,126,2026-11-27,2026-12-03 08:23 UTC,ok
-Giants Ridge,giantsridge,MN,USA,Mid,14913,3597,2430,76,2026-12-01,2026-12-03 08:23 UTC,ok
-Glen Eden,glen_eden,ON,Canada,Mid,26163,638,18990,746,2026-11-25,2026-12-03 08:23 UTC,ok
-Granby Ranch,granbyranch,CO,USA,Mid,14804,1087,9269,234,2026-12-02,2026-12-03 08:23 UTC,ok
-Granite Peak,granitepeakskiarea,WI,USA,Mid,30275,2089,42042,812,2026-12-02,2026-12-03 08:23 UTC,ok
-Great Divide,skigd,MT,USA,Mid,10150,1453,15125,152,2026-12-02,2026-12-03 08:23 UTC,ok
-Greek Peak,greekpeak,NY,USA,Mid,21920,1681,8145,156,2026-12-03,2026-12-03 08:23 UTC,ok
-Grouse Mountain,grousemountain,BC,Canada,Mid,93743,2728,28913,1058,2026-12-02,2026-12-03 08:23 UTC,ok
-Gunstock,gunstockmtn,NH,USA,Mid,31516,2802,13184,228,2026-12-01,2026-12-03 08:23 UTC,ok
-Hermitage Club at Haystack,hermitageclub,VT,USA,Mid,9092,498,3980,188,2026-11-16,2026-12-03 08:23 UTC,ok
-Hidden Valley Resort,hvresortpa,PA,USA,Mid,12538,1372,9490,198,2026-11-25,2026-12-03 08:23 UTC,ok
-HoliMont,holimont,NY,USA,Mid,12078,2406,6478,124,2026-11-28,2026-12-03 08:23 UTC,ok
-Homewood Mountain Resort,skihomewood,CA,USA,Mid,20824,1424,,107,2026-12-02,2026-12-03 08:23 UTC,ok
-Hoodoo,skihoodoo,OR,USA,Mid,28917,1147,12109,88,2026-12-02,2026-12-03 08:23 UTC,ok
-Horseshoe Resort,horseshoeresort,ON,Canada,Mid,53121,2589,7740,90,2026-11-30,2026-12-03 08:23 UTC,ok
-Hudson Bay Mountain,hudsonbaymountain,BC,Canada,Mid,7288,1542,4011,14,2026-12-02,2026-12-03 08:23 UTC,ok
-Hunter Mountain,huntermountain,NY,USA,Mid,70452,1226,13950,712,2026-12-02,2026-12-03 08:23 UTC,ok
-Jay Peak,jaypeakresort,VT,USA,Mid,151377,6403,31748,275,2026-12-02,2026-12-03 08:23 UTC,ok
-Jiminy Peak,jiminypeak,MA,USA,Mid,35762,2831,37363,419,2026-12-02,2026-12-03 08:23 UTC,ok
-June Mountain,junemountain,CA,USA,Mid,48719,1225,4440,673,2026-11-26,2026-12-03 08:23 UTC,ok
-Kicking Horse Resort,kickinghorsemtn,BC,Canada,Mid,103269,3101,16367,232,2026-12-01,2026-12-03 08:23 UTC,ok
-King Pine,kingpineski,NH,USA,Mid,8596,2225,,63,2026-12-02,2026-12-03 08:23 UTC,ok
-Kissing Bridge,kissingbridge,NY,USA,Mid,13883,1790,5240,50,2026-11-29,2026-12-03 08:23 UTC,ok
-Labrador Mountain,skicny,NY,USA,Mid,4191,1280,1598,14,2026-12-03,2026-12-03 08:23 UTC,ok
-Le Valinouet,valinouet,QC,Canada,Mid,9081,282,4747,142,2026-12-02,2026-12-03 08:23 UTC,ok
+Caberfae Peaks,caberfaepeaks,MI,USA,Mid,22917,1909,37585,320,2026-12-02,2026-12-03 14:23 UTC,ok
+Caledon Ski Club,caledonskiclub,ON,Canada,Mid,4332,813,6224,72,2026-11-25,2026-12-03 14:23 UTC,ok
+Camp Fortune,campfortune,QC,Canada,Mid,18293,2108,10350,257,2026-12-02,2026-12-03 14:23 UTC,ok
+Canaan Valley Resort,canaanresort,WV,USA,Mid,17301,2417,2986,29,2026-12-02,2026-12-03 14:23 UTC,ok
+Cannon Mountain,cannonmountain,NH,USA,Mid,46303,1370,,880,2026-12-02,2026-12-03 14:23 UTC,ok
+Cannonsburg,cannonsburg,MI,USA,Mid,,,,,,2026-12-03 14:23 UTC,unavailable: Invalid user id
+Canyon Ski Resort (Ski Red Deer),canyonskiresort,AB,Canada,Mid,14126,784,5458,134,2026-12-01,2026-12-03 14:23 UTC,ok
+Cascade Mountain,cascademountain,WI,USA,Mid,17923,615,25992,641,2026-11-30,2026-12-03 14:23 UTC,ok
+Cataloochee,cataloocheeskiarea,NC,USA,Mid,33722,476,50543,900,2026-11-29,2026-12-03 14:23 UTC,ok
+Catamount,catamountmtnresort,NY,USA,Mid,18203,1675,22048,104,2026-12-01,2026-12-03 14:23 UTC,ok
+Centre de Ski Le Relais,skirelais,QC,Canada,Mid,10004,463,35216,134,2026-12-02,2026-12-03 14:23 UTC,ok
+Chestnut Mountain Resort,chestnutmtn,IL,USA,Mid,16658,1035,49908,84,2026-12-02,2026-12-03 14:23 UTC,ok
+China Peak Mountain Resort,skichinapeak,CA,USA,Mid,41983,1600,76636,1174,2026-12-01,2026-12-03 14:23 UTC,ok
+Christie Mountain,christiemountain_wi,WI,USA,Mid,2538,779,,74,2026-12-02,2026-12-03 14:23 UTC,ok
+Crabbe Mountain,crabbemtn,NB,Canada,Mid,13680,1609,1963,42,2026-12-02,2026-12-03 14:23 UTC,ok
+Craigleith Ski Club,craigleithskiclub,ON,Canada,Mid,7182,620,6912,171,2026-11-13,2026-12-03 14:23 UTC,ok
+Cranmore,cranmoremountain,NH,USA,Mid,22177,2388,8008,100,2026-12-02,2026-12-03 14:23 UTC,ok
+Crotched Mountain,crotched_mountain,NH,USA,Mid,16444,536,2569,162,2026-12-03,2026-12-03 14:23 UTC,ok
+Crystal Mountain,crystalmountainmi,MI,USA,Mid,42377,3484,19783,296,2026-12-03,2026-12-03 14:23 UTC,ok
+Crystal Mountain,crystalmountain,WA,USA,Mid,126424,2694,78209,2113,2026-12-03,2026-12-03 14:23 UTC,ok
+Crystal Ridge,crystalridgeski,WI,USA,Mid,7491,911,8762,275,2026-12-02,2026-12-03 14:23 UTC,ok
+Cuchara Mountain Park,cucharamountainpark,CO,USA,Mid,3034,358,5464,148,2026-01-17,2026-12-03 14:23 UTC,ok
+Cypress Mountain,cypressmtn,BC,Canada,Mid,72077,2484,39558,393,2026-12-02,2026-12-03 14:23 UTC,ok
+Dagmar,skidagmar,ON,Canada,Mid,13673,1208,,296,2026-12-02,2026-12-03 14:23 UTC,ok
+Dartmouth Skiway,dartmouthskiway,NH,USA,Mid,5806,355,,160,2026-11-05,2026-12-03 14:23 UTC,ok
+Deer Mountain Village,deermountainvillage,SD,USA,Mid,3524,285,4294,57,2026-12-01,2026-12-03 14:23 UTC,ok
+Devil's Head,devilsheadresort,WI,USA,Mid,10189,913,2281,35,2026-11-30,2026-12-03 14:23 UTC,ok
+Diamond Peak,diamondpeak,NV,USA,Mid,22340,1811,7134,93,2026-12-03,2026-12-03 14:23 UTC,ok
+Discovery Ski Area,discoveryskiarea,MT,USA,Mid,18387,600,29509,976,2026-11-28,2026-12-03 14:23 UTC,ok
+Dodge Ridge,dodgeridge,CA,USA,Mid,35299,1247,44572,1212,2026-12-02,2026-12-03 14:23 UTC,ok
+Donner Ski Ranch,donnerskiranch,CA,USA,Mid,6600,572,20384,100,2026-11-27,2026-12-03 14:23 UTC,ok
+Eagle Point,skieaglepoint,UT,USA,Mid,22696,1523,12350,512,2026-11-30,2026-12-03 14:23 UTC,ok
+Eaglecrest Ski Area,skieaglecrest,AK,USA,Mid,17877,2010,6386,183,2026-12-02,2026-12-03 14:23 UTC,ok
+Eldora,eldoramtnresort,CO,USA,Mid,58825,2769,16793,448,2026-12-02,2026-12-03 14:23 UTC,ok
+Elk Mountain,elkmountainskiresort,PA,USA,Mid,398,9,1984,16,2025-11-19,2026-12-03 14:23 UTC,ok
+Fortress Mountain Resort,fortressmountainresort,AB,Canada,Mid,3983,156,4788,278,2026-03-14,2026-12-03 14:23 UTC,ok
+Georgian Peaks Club,georgianpeaks,ON,Canada,Mid,5928,878,5395,126,2026-11-27,2026-12-03 14:23 UTC,ok
+Giants Ridge,giantsridge,MN,USA,Mid,14912,3597,2436,76,2026-12-01,2026-12-03 14:23 UTC,ok
+Glen Eden,glen_eden,ON,Canada,Mid,26167,638,18991,746,2026-11-25,2026-12-03 14:23 UTC,ok
+Granby Ranch,granbyranch,CO,USA,Mid,14804,1087,9279,236,2026-12-02,2026-12-03 14:23 UTC,ok
+Granite Peak,granitepeakskiarea,WI,USA,Mid,30281,2089,42140,812,2026-12-02,2026-12-03 14:23 UTC,ok
+Great Divide,skigd,MT,USA,Mid,10149,1453,15125,152,2026-12-02,2026-12-03 14:23 UTC,ok
+Greek Peak,greekpeak,NY,USA,Mid,21919,1681,8168,156,2026-12-03,2026-12-03 14:23 UTC,ok
+Grouse Mountain,grousemountain,BC,Canada,Mid,93753,2728,28972,1058,2026-12-02,2026-12-03 14:23 UTC,ok
+Gunstock,gunstockmtn,NH,USA,Mid,31520,2802,13190,228,2026-12-01,2026-12-03 14:23 UTC,ok
+Hermitage Club at Haystack,hermitageclub,VT,USA,Mid,9091,498,3981,188,2026-11-16,2026-12-03 14:23 UTC,ok
+Hidden Valley Resort,hvresortpa,PA,USA,Mid,12538,1372,9511,198,2026-11-25,2026-12-03 14:23 UTC,ok
+HoliMont,holimont,NY,USA,Mid,12076,2406,6479,124,2026-11-28,2026-12-03 14:23 UTC,ok
+Homewood Mountain Resort,skihomewood,CA,USA,Mid,20825,1424,,112,2026-12-02,2026-12-03 14:23 UTC,ok
+Hoodoo,skihoodoo,OR,USA,Mid,28913,1147,12113,88,2026-12-02,2026-12-03 14:23 UTC,ok
+Horseshoe Resort,horseshoeresort,ON,Canada,Mid,53123,2589,7744,90,2026-11-30,2026-12-03 14:23 UTC,ok
+Hudson Bay Mountain,hudsonbaymountain,BC,Canada,Mid,7289,1542,4036,15,2026-12-02,2026-12-03 14:23 UTC,ok
+Hunter Mountain,huntermountain,NY,USA,Mid,70451,1226,15274,713,2026-12-02,2026-12-03 14:23 UTC,ok
+Jay Peak,jaypeakresort,VT,USA,Mid,151374,6403,31872,278,2026-12-02,2026-12-03 14:23 UTC,ok
+Jiminy Peak,jiminypeak,MA,USA,Mid,35763,2831,39880,433,2026-12-02,2026-12-03 14:23 UTC,ok
+June Mountain,junemountain,CA,USA,Mid,48715,1225,4440,673,2026-11-26,2026-12-03 14:23 UTC,ok
+Kicking Horse Resort,kickinghorsemtn,BC,Canada,Mid,103266,3101,16393,232,2026-12-01,2026-12-03 14:23 UTC,ok
+King Pine,kingpineski,NH,USA,Mid,8596,2225,,63,2026-12-02,2026-12-03 14:23 UTC,ok
+Kissing Bridge,kissingbridge,NY,USA,Mid,13886,1790,5240,50,2026-11-29,2026-12-03 14:23 UTC,ok
+Labrador Mountain,skicny,NY,USA,Mid,4192,1280,1602,14,2026-12-03,2026-12-03 14:23 UTC,ok
+Le Valinouet,valinouet,QC,Canada,Mid,9084,282,4750,142,2026-12-02,2026-12-03 14:23 UTC,ok
 Lee Canyon,leecanyonlv,NV,USA,Mid,67574,2349,52028,1318,2026-12-02,2026-12-03 08:23 UTC,ok
 Liberty Mountain,libertymtn,PA,USA,Mid,26354,1815,5244,213,2026-12-01,2026-12-03 08:23 UTC,ok
 Little Switzerland,littleswitz,WI,USA,Mid,16821,1823,37583,527,2026-11-30,2026-12-03 08:23 UTC,ok
