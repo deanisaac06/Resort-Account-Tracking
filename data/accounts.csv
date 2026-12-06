@@ -7,7 +7,7 @@ Angel Fire Resort,angel_fire_resort,NM,USA,Major,30130,1817,16777,104,2026-12-04
 Aspen Snowmass (4 mountains),aspensnowmass,CO,USA,Major,388674,5762,37279,1248,2026-12-05,2026-12-06 15:23 UTC,ok
 Banff Sunshine Village,sunshinevillage,AB,Canada,Major,203376,6290,35650,864,2026-12-05,2026-12-06 15:23 UTC,ok
 Beaver Creek Resort,beavercreek,CO,USA,Major,179918,1396,33163,1272,2026-12-04,2026-12-06 15:23 UTC,ok
-Big Bear Mountain Resort (Bear Mountain + Snow Summit),bigbearmountainresort,CA,USA,Major,262203,4752,107522,1700,2026-12-06,2026-12-06 20:23 UTC,ok
+Big Bear Mountain Resort (Bear Mountain + Snow Summit),bigbearmountainresort,CA,USA,Major,262212,4752,107556,1702,2026-12-06,2026-12-06 21:23 UTC,ok
 Big Sky Resort,bigskyresort,MT,USA,Major,257209,3193,33119,965,2026-12-06,2026-12-06 15:23 UTC,ok
 Big White Ski Resort,skibigwhite,BC,Canada,Major,112118,3511,30951,726,2026-12-06,2026-12-06 15:23 UTC,ok
 Blue Mountain Resort,bluemtnresort,ON,Canada,Major,135245,2964,37169,276,2026-12-04,2026-12-06 15:23 UTC,ok
@@ -35,7 +35,7 @@ Killington,killingtonmtn,VT,USA,Major,219883,4715,42601,1048,2026-12-05,2026-12-
 Kimberley Alpine Resort,kimberleyalpineresort,BC,Canada,Major,18036,2932,17013,99,2026-12-05,2026-12-06 16:23 UTC,ok
 Kirkwood Mountain Resort,kirkwoodmtn,CA,USA,Major,97957,1607,52907,738,2026-12-05,2026-12-06 16:23 UTC,ok
 Lake Louise Ski Area,skilouise,AB,Canada,Major,168078,4382,20690,342,2026-12-05,2026-12-06 16:23 UTC,ok
-Le Massif de Charlevoix,lemassif,QC,Canada,Major,39289,2057,14321,116,2026-12-05,2026-12-06 20:23 UTC,ok
+Le Massif de Charlevoix,lemassif,QC,Canada,Major,39290,2058,10908,117,2026-12-06,2026-12-06 21:23 UTC,ok
 Loon Mountain,loonmtnresort,NH,USA,Major,72285,3558,17463,532,2026-12-03,2026-12-06 16:23 UTC,ok
 Loveland Ski Area,lovelandskiarea,CO,USA,Major,87111,3284,16083,748,2026-12-05,2026-12-06 16:23 UTC,ok
 Mammoth Mountain,mammothmountain,CA,USA,Major,722405,7480,168173,2912,2026-12-06,2026-12-06 16:23 UTC,ok
@@ -53,7 +53,7 @@ Northstar California,northstar_california,CA,USA,Major,135882,2946,20862,810,202
 Okemo,okemomtn,VT,USA,Major,80489,1103,30702,781,2026-12-04,2026-12-06 16:23 UTC,ok
 Palisades Tahoe,palisadestahoe,CA,USA,Major,276779,4610,52034,2066,2026-12-04,2026-12-06 16:23 UTC,ok
 Panorama Mountain Resort,panoramaresort,BC,Canada,Major,50976,1529,,428,2026-12-04,2026-12-06 16:23 UTC,ok
-Park City Mountain,pcski,UT,USA,Major,209938,3449,123836,1129,2026-12-06,2026-12-06 20:23 UTC,ok
+Park City Mountain,pcski,UT,USA,Major,209948,3449,125022,1130,2026-12-06,2026-12-06 21:23 UTC,ok
 Perfect North Slopes,perfectnorth,IN,USA,Major,57696,627,267602,1348,2026-11-24,2026-12-06 16:23 UTC,ok
 Pine Knob,skipineknob,MI,USA,Major,18986,1418,61452,118,2026-12-01,2026-12-06 16:23 UTC,ok
 Powder Mountain,powdermountain,UT,USA,Major,88697,4200,20605,584,2026-12-05,2026-12-06 16:23 UTC,ok
@@ -226,7 +226,7 @@ Mont Édouard,montedouard,QC,Canada,Mid,7313,772,9860,50,2026-12-04,2026-12-06 1
 Montage Mountain,montagemtnpa,PA,USA,Mid,75935,5469,19907,242,2026-12-06,2026-12-06 19:23 UTC,ok
 Montana Snowbowl,themontanasnowbowl,MT,USA,Mid,12825,393,7822,266,2026-11-20,2026-12-06 19:23 UTC,ok
 Mount Kato,mountkato,MN,USA,Mid,4861,1125,5522,90,2026-12-06,2026-12-06 19:23 UTC,ok
-Mount Pakenham,mountpakenham,ON,Canada,Mid,8689,1021,9383,120,2026-12-05,2026-12-06 20:23 UTC,ok
+Mount Pakenham,mountpakenham,ON,Canada,Mid,8690,1021,9385,122,2026-12-05,2026-12-06 21:23 UTC,ok
 Mount Peter,mountpeter,NY,USA,Mid,12339,1465,13081,66,2026-12-05,2026-12-06 19:23 UTC,ok
 Mount Ski Gull,mtskigull,MN,USA,Mid,3115,1287,,22,2026-12-05,2026-12-06 19:23 UTC,ok
 Mount Southington,mtsouthington,CT,USA,Mid,14590,1598,4060,108,2026-12-04,2026-12-06 19:23 UTC,ok
@@ -352,48 +352,48 @@ Whitecap Mountain,whitecapmountains,WI,USA,Mid,377,14,,14,2024-04-20,2026-12-06 
 Whiteface,whiteface_mt,NY,USA,Mid,99446,4027,31088,794,2026-12-06,2026-12-06 20:23 UTC,ok
 Whitetail Resort,whitetailresort,PA,USA,Mid,22610,1124,5294,196,2026-12-04,2026-12-06 20:23 UTC,ok
 Wild Mountain,skiwildmtn,MN,USA,Mid,22650,3063,5623,136,2026-12-06,2026-12-06 20:23 UTC,ok
-Wildcat Mountain,wildcatmountain,NH,USA,Mid,37915,900,11724,460,2026-12-05,2026-12-06 13:46 UTC,ok
-Willamette Pass,skiwillamette,OR,USA,Mid,14937,416,45046,563,2026-12-02,2026-12-06 13:46 UTC,ok
-Willard Mountain,willardmountainskiarea,NY,USA,Mid,1255,275,2333,12,2026-12-04,2026-12-06 13:46 UTC,ok
-WinSport (Canada Olympic Park),winsportcanada,AB,Canada,Mid,24678,3115,5437,36,2026-12-02,2026-12-06 13:46 UTC,ok
-Windham Mountain Club,windhammountainclub,NY,USA,Mid,39822,1107,6092,133,2026-12-05,2026-12-06 13:46 UTC,ok
-Wintergreen,wintergreenresortva,VA,USA,Mid,32131,1232,10712,185,2026-12-02,2026-12-06 13:46 UTC,ok
-Winterplace,skiwinterplace,WV,USA,Mid,9996,1160,7203,20,2026-12-05,2026-12-06 13:46 UTC,ok
-Alta Sierra Ski Resort,altasierraski,CA,USA,Small,6266,383,20693,348,2026-03-01,2026-12-06 13:46 UTC,ok
-Antelope Butte,antelope_butte,WY,USA,Small,5335,2812,3723,77,2026-12-06,2026-12-06 13:46 UTC,ok
-Anthony Lakes,anthonylakes,OR,USA,Small,5841,262,1682,78,2026-12-04,2026-12-06 13:46 UTC,ok
-Arctic Valley Ski Area,arcticvalley,AK,USA,Small,8230,1812,,46,2026-12-05,2026-12-06 13:46 UTC,ok
-Ascutney Outdoors,ascutneyoutdoors,VT,USA,Small,4984,605,959,19,2026-12-01,2026-12-06 13:46 UTC,ok
-Ausblick Ski Hill,ausblick_ski_club,WI,USA,Small,,,,,,2026-12-06 13:46 UTC,unavailable: Invalid user id
-Batawa Ski Hill,batawaskihill,ON,Canada,Small,6330,2281,13012,42,2026-12-02,2026-12-06 13:46 UTC,ok
-Bear Paw Ski Bowl,bearpawskibowl,MT,USA,Small,1668,62,,88,2025-10-20,2026-12-06 13:46 UTC,ok
-Beartooth Basin,beartoothbasin,WY,USA,Small,15457,130,44022,1392,2026-06-24,2026-12-06 13:46 UTC,ok
-Belle Neige,stationbelleneige,QC,Canada,Small,4346,575,5019,38,2026-12-05,2026-12-06 13:46 UTC,ok
-Big Rock Mountain,bigrockmountain,ME,USA,Small,1970,382,75042,34,2026-12-03,2026-12-06 13:46 UTC,ok
-Big Snow American Dream,bigsnowad,NJ,USA,Small,84230,2199,9062,89,2026-12-04,2026-12-06 13:46 UTC,ok
-Black Mountain of Maine,blackmountainofmaine,ME,USA,Small,8406,4739,4699,4,2026-12-05,2026-12-06 13:46 UTC,ok
-Blue Hills Ski Area,bluehillsboston,MA,USA,Small,7639,507,2368,20,2026-12-03,2026-12-06 13:46 UTC,ok
-Blue Ridge Mountain Resort,blueridgemountainresort,AB,Canada,Small,906,116,1544,28,2026-11-30,2026-12-06 13:46 UTC,ok
-Bousquet Mountain,bousquet.mountain,MA,USA,Small,4386,566,1741,51,2026-12-05,2026-12-06 13:46 UTC,ok
-Brattleboro Ski Hill,brattleboroskihill,VT,USA,Small,1455,398,1334,48,2026-12-03,2026-12-06 13:46 UTC,ok
-Buckskin Hills,buckskinhillsmx,UT,USA,Small,908,44,,29,2024-08-30,2026-12-06 13:46 UTC,ok
-Calabogie Peaks,calabogiepeaks,ON,Canada,Small,10497,2021,,7,2026-12-05,2026-12-06 13:46 UTC,ok
-Camden Snow Bowl,camdensnowbowl,ME,USA,Small,7411,385,2861,76,2026-12-02,2026-12-06 13:46 UTC,ok
-Campton Mountain,camptonmountainski,NH,USA,Small,382,69,,3,2026-11-21,2026-12-06 13:46 UTC,ok
-Cazenovia Ski Club,skicazclub,NY,USA,Small,288,92,311,12,2026-09-01,2026-12-06 13:46 UTC,ok
-Centre Vorlage,centre_vorlage,QC,Canada,Small,3879,728,3986,16,2026-12-05,2026-12-06 13:46 UTC,ok
-Cherry Peak,cherrypeakresort,UT,USA,Small,11490,1649,2003,6,2026-11-18,2026-12-06 13:46 UTC,ok
-Clearwater Ski Hill,clearwaterskihill,BC,Canada,Small,765,119,,10,2026-05-27,2026-12-06 13:46 UTC,ok
-Club de ski de Beauce,clubskibeauce,QC,Canada,Small,1067,362,3368,9,2026-12-02,2026-12-06 14:23 UTC,ok
-Cochran's Ski Area,cochransskiarea,VT,USA,Small,11635,1023,9923,388,2026-12-03,2026-12-06 14:23 UTC,ok
-Coffee Mill,coffeemillski,MN,USA,Small,1564,130,,72,2026-12-02,2026-12-06 14:23 UTC,ok
-Cooper Spur,cooperspurmountainresort,OR,USA,Small,3809,927,,16,2026-12-04,2026-12-06 14:23 UTC,ok
-Crescent Hill,hicrescenthill,IA,USA,Small,5695,1157,947,26,2026-12-03,2026-12-06 14:23 UTC,ok
-Detroit Mountain,detroitmountain,MN,USA,Small,9166,2323,7127,18,2026-12-04,2026-12-06 14:23 UTC,ok
-Devil's Glen Country Club,devilsglencountryclub,ON,Canada,Small,3817,721,4294,84,2026-12-03,2026-12-06 14:23 UTC,ok
-Dry Hill,dryhillskiarea,NY,USA,Small,2571,466,9771,11,2026-12-04,2026-12-06 14:23 UTC,ok
-Dryden Ski Club,skidryden,ON,Canada,Small,567,207,392,2,2026-11-27,2026-12-06 14:23 UTC,ok
-Eastlink Park,eastlinkpark,AB,Canada,Small,813,716,534,6,2026-12-06,2026-12-06 14:23 UTC,ok
+Wildcat Mountain,wildcatmountain,NH,USA,Mid,37935,900,11863,479,2026-12-05,2026-12-06 21:23 UTC,ok
+Willamette Pass,skiwillamette,OR,USA,Mid,14943,416,45070,563,2026-12-02,2026-12-06 21:23 UTC,ok
+Willard Mountain,willardmountainskiarea,NY,USA,Mid,1255,275,2336,12,2026-12-04,2026-12-06 21:23 UTC,ok
+WinSport (Canada Olympic Park),winsportcanada,AB,Canada,Mid,24685,3115,5451,36,2026-12-02,2026-12-06 21:23 UTC,ok
+Windham Mountain Club,windhammountainclub,NY,USA,Mid,39824,1107,6108,133,2026-12-05,2026-12-06 21:23 UTC,ok
+Wintergreen,wintergreenresortva,VA,USA,Mid,32143,1232,10741,187,2026-12-02,2026-12-06 21:23 UTC,ok
+Winterplace,skiwinterplace,WV,USA,Mid,10007,1160,7286,20,2026-12-05,2026-12-06 21:23 UTC,ok
+Alta Sierra Ski Resort,altasierraski,CA,USA,Small,6268,383,20698,348,2026-03-01,2026-12-06 21:23 UTC,ok
+Antelope Butte,antelope_butte,WY,USA,Small,5350,2812,4683,78,2026-12-06,2026-12-06 21:23 UTC,ok
+Anthony Lakes,anthonylakes,OR,USA,Small,5848,262,1752,78,2026-12-04,2026-12-06 21:23 UTC,ok
+Arctic Valley Ski Area,arcticvalley,AK,USA,Small,8231,1812,,46,2026-12-05,2026-12-06 21:23 UTC,ok
+Ascutney Outdoors,ascutneyoutdoors,VT,USA,Small,4984,605,959,19,2026-12-01,2026-12-06 21:23 UTC,ok
+Ausblick Ski Hill,ausblick_ski_club,WI,USA,Small,,,,,,2026-12-06 21:23 UTC,unavailable: Invalid user id
+Batawa Ski Hill,batawaskihill,ON,Canada,Small,6331,2281,13046,42,2026-12-02,2026-12-06 21:23 UTC,ok
+Bear Paw Ski Bowl,bearpawskibowl,MT,USA,Small,1668,62,,88,2025-10-20,2026-12-06 21:23 UTC,ok
+Beartooth Basin,beartoothbasin,WY,USA,Small,15457,130,44023,1392,2026-06-24,2026-12-06 21:23 UTC,ok
+Belle Neige,stationbelleneige,QC,Canada,Small,4347,575,5105,38,2026-12-05,2026-12-06 21:23 UTC,ok
+Big Rock Mountain,bigrockmountain,ME,USA,Small,1970,382,75046,34,2026-12-03,2026-12-06 21:23 UTC,ok
+Big Snow American Dream,bigsnowad,NJ,USA,Small,84238,2199,9129,90,2026-12-04,2026-12-06 21:23 UTC,ok
+Black Mountain of Maine,blackmountainofmaine,ME,USA,Small,8406,4740,4843,4,2026-12-06,2026-12-06 21:23 UTC,ok
+Blue Hills Ski Area,bluehillsboston,MA,USA,Small,7640,507,2386,20,2026-12-03,2026-12-06 21:23 UTC,ok
+Blue Ridge Mountain Resort,blueridgemountainresort,AB,Canada,Small,906,116,1544,28,2026-11-30,2026-12-06 21:23 UTC,ok
+Bousquet Mountain,bousquet.mountain,MA,USA,Small,4389,566,1744,52,2026-12-05,2026-12-06 21:23 UTC,ok
+Brattleboro Ski Hill,brattleboroskihill,VT,USA,Small,1456,398,1334,48,2026-12-03,2026-12-06 21:23 UTC,ok
+Buckskin Hills,buckskinhillsmx,UT,USA,Small,908,44,,29,2024-08-30,2026-12-06 21:23 UTC,ok
+Calabogie Peaks,calabogiepeaks,ON,Canada,Small,10499,2025,7232,6,2026-12-06,2026-12-06 21:23 UTC,ok
+Camden Snow Bowl,camdensnowbowl,ME,USA,Small,7411,385,2864,76,2026-12-02,2026-12-06 21:23 UTC,ok
+Campton Mountain,camptonmountainski,NH,USA,Small,382,69,,3,2026-11-21,2026-12-06 21:23 UTC,ok
+Cazenovia Ski Club,skicazclub,NY,USA,Small,288,92,314,12,2026-09-01,2026-12-06 21:23 UTC,ok
+Centre Vorlage,centre_vorlage,QC,Canada,Small,3879,729,4639,17,2026-12-06,2026-12-06 21:23 UTC,ok
+Cherry Peak,cherrypeakresort,UT,USA,Small,11494,1649,2003,6,2026-11-18,2026-12-06 21:23 UTC,ok
+Clearwater Ski Hill,clearwaterskihill,BC,Canada,Small,765,119,,10,2026-05-27,2026-12-06 21:23 UTC,ok
+Club de ski de Beauce,clubskibeauce,QC,Canada,Small,1067,362,3368,9,2026-12-02,2026-12-06 21:23 UTC,ok
+Cochran's Ski Area,cochransskiarea,VT,USA,Small,11637,1023,9929,388,2026-12-03,2026-12-06 21:23 UTC,ok
+Coffee Mill,coffeemillski,MN,USA,Small,1564,130,,72,2026-12-02,2026-12-06 21:23 UTC,ok
+Cooper Spur,cooperspurmountainresort,OR,USA,Small,3809,927,,16,2026-12-04,2026-12-06 21:23 UTC,ok
+Crescent Hill,hicrescenthill,IA,USA,Small,5695,1159,976,22,2026-12-06,2026-12-06 21:23 UTC,ok
+Detroit Mountain,detroitmountain,MN,USA,Small,9168,2323,7183,18,2026-12-04,2026-12-06 21:23 UTC,ok
+Devil's Glen Country Club,devilsglencountryclub,ON,Canada,Small,3818,721,4298,84,2026-12-03,2026-12-06 21:23 UTC,ok
+Dry Hill,dryhillskiarea,NY,USA,Small,2571,466,10057,11,2026-12-04,2026-12-06 21:23 UTC,ok
+Dryden Ski Club,skidryden,ON,Canada,Small,567,207,394,2,2026-11-27,2026-12-06 21:23 UTC,ok
+Eastlink Park,eastlinkpark,AB,Canada,Small,813,716,541,7,2026-12-06,2026-12-06 21:23 UTC,ok
 Echo Valley,echovalleychelan,WA,USA,Small,2104,185,,26,2026-11-22,2026-12-06 14:23 UTC,ok
 Edmonton Ski Club,edmontonskiclub,AB,Canada,Small,6234,962,4060,45,2026-12-04,2026-12-06 14:23 UTC,ok
 Fairmont Hot Springs,fairmonthotspringsresort,BC,Canada,Small,19062,2346,,8,2026-12-05,2026-12-06 14:23 UTC,ok
