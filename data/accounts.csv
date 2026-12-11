@@ -53,7 +53,7 @@ Northstar California,northstar_california,CA,USA,Major,136188,2949,12248,299,202
 Okemo,okemomtn,VT,USA,Major,80894,1106,28372,880,2026-12-10,2026-12-11 17:23 UTC,ok
 Palisades Tahoe,palisadestahoe,CA,USA,Major,277143,4614,58202,1496,2026-12-11,2026-12-11 17:23 UTC,ok
 Panorama Mountain Resort,panoramaresort,BC,Canada,Major,51198,1535,,441,2026-12-10,2026-12-11 17:23 UTC,ok
-Park City Mountain,pcski,UT,USA,Major,210496,3453,69572,1081,2026-12-10,2026-12-11 19:23 UTC,ok
+Park City Mountain,pcski,UT,USA,Major,210502,3453,69577,1081,2026-12-10,2026-12-11 20:23 UTC,ok
 Perfect North Slopes,perfectnorth,IN,USA,Major,58295,628,274719,1451,2026-12-08,2026-12-11 17:23 UTC,ok
 Pine Knob,skipineknob,MI,USA,Major,19071,1418,62582,118,2026-12-01,2026-12-11 17:23 UTC,ok
 Powder Mountain,powdermountain,UT,USA,Major,88896,4206,20863,556,2026-12-08,2026-12-11 17:23 UTC,ok
@@ -77,7 +77,7 @@ Sugar Bowl Resort,sugarbowlresort,CA,USA,Major,60983,2264,22428,868,2026-12-11,2
 Sugarbush,sugarbush_vt,VT,USA,Major,105381,4044,32598,574,2026-12-11,2026-12-11 17:23 UTC,ok
 Sugarloaf,sugarloafmountain,ME,USA,Major,120829,8950,14261,391,2026-12-10,2026-12-11 17:23 UTC,ok
 Summit at Snoqualmie,summitatsnoqualmie,WA,USA,Major,88170,2423,40262,779,2026-12-10,2026-12-11 17:23 UTC,ok
-Sun Peaks Resort,sunpeaksresort,BC,Canada,Major,83865,3598,13580,221,2026-12-11,2026-12-11 19:23 UTC,ok
+Sun Peaks Resort,sunpeaksresort,BC,Canada,Major,83864,3599,12568,190,2026-12-11,2026-12-11 20:23 UTC,ok
 Sun Valley,sunvalley,ID,USA,Major,122870,4009,22768,934,2026-12-10,2026-12-11 17:23 UTC,ok
 Sunday River,sundayriver,ME,USA,Major,134506,4396,51390,1194,2026-12-11,2026-12-11 17:23 UTC,ok
 Tamarack Resort,tamarackresort,ID,USA,Major,47723,3875,17648,98,2026-12-10,2026-12-11 17:23 UTC,ok
@@ -150,7 +150,7 @@ Chestnut Mountain Resort,chestnutmtn,IL,USA,Mid,16778,1039,7155,281,2026-12-09,2
 China Peak Mountain Resort,skichinapeak,CA,USA,Mid,42316,1608,32826,706,2026-12-11,2026-12-11 18:23 UTC,ok
 Christie Mountain,christiemountain_wi,WI,USA,Mid,2559,784,,75,2026-12-08,2026-12-11 18:23 UTC,ok
 Crabbe Mountain,crabbemtn,NB,Canada,Mid,13745,1620,3698,54,2026-12-10,2026-12-11 18:23 UTC,ok
-Craigleith Ski Club,craigleithskiclub,ON,Canada,Mid,7320,623,11325,190,2026-12-10,2026-12-11 19:23 UTC,ok
+Craigleith Ski Club,craigleithskiclub,ON,Canada,Mid,7322,623,11335,190,2026-12-10,2026-12-11 20:23 UTC,ok
 Cranmore,cranmoremountain,NH,USA,Mid,22337,2396,7963,140,2026-12-10,2026-12-11 18:23 UTC,ok
 Crotched Mountain,crotched_mountain,NH,USA,Mid,16533,538,3524,176,2026-12-04,2026-12-11 18:23 UTC,ok
 Crystal Mountain,crystalmountainmi,MI,USA,Mid,42552,3488,3961,119,2026-12-11,2026-12-11 18:23 UTC,ok
@@ -189,7 +189,7 @@ Horseshoe Resort,horseshoeresort,ON,Canada,Mid,53173,2591,8651,90,2026-12-05,202
 Hudson Bay Mountain,hudsonbaymountain,BC,Canada,Mid,7362,1567,4426,48,2026-12-11,2026-12-11 19:23 UTC,ok
 Hunter Mountain,huntermountain,NY,USA,Mid,70755,1230,13211,630,2026-12-08,2026-12-11 19:23 UTC,ok
 Jay Peak,jaypeakresort,VT,USA,Mid,151958,6416,11651,118,2026-12-10,2026-12-11 19:23 UTC,ok
-Jiminy Peak,jiminypeak,MA,USA,Mid,35936,2835,25385,474,2026-12-10,2026-12-11 19:23 UTC,ok
+Jiminy Peak,jiminypeak,MA,USA,Mid,35938,2835,25597,474,2026-12-10,2026-12-11 20:23 UTC,ok
 June Mountain,junemountain,CA,USA,Mid,48876,1227,4623,595,2026-12-10,2026-12-11 19:23 UTC,ok
 Kicking Horse Resort,kickinghorsemtn,BC,Canada,Mid,103626,3111,27947,378,2026-12-10,2026-12-11 19:23 UTC,ok
 King Pine,kingpineski,NH,USA,Mid,8636,2226,4634,73,2026-12-10,2026-12-11 19:23 UTC,ok
@@ -247,101 +247,101 @@ Mt. Spokane,mtspokane,WA,USA,Mid,25273,1501,15164,530,2026-12-05,2026-12-11 19:2
 Mulligan's Hollow,mulligans.hollow,MI,USA,Mid,8303,1004,,53,2026-12-07,2026-12-11 19:23 UTC,ok
 Murray Ridge,murrayridge,BC,Canada,Mid,2286,879,,18,2026-12-11,2026-12-11 19:23 UTC,ok
 Mystery Mountain,mystery_mountain,MB,Canada,Mid,462,130,503,9,2026-10-01,2026-12-11 19:23 UTC,ok
-Nakiska,nakiskaskiarea,AB,Canada,Mid,22849,1804,9623,232,2026-12-07,2026-12-11 19:23 UTC,ok
-Nordic Mountain,nordicmountain,WI,USA,Mid,7166,1076,15770,420,2026-12-10,2026-12-11 14:23 UTC,ok
-Nordic Valley,nordicvalley,UT,USA,Mid,15035,1053,18885,364,2026-12-11,2026-12-11 14:23 UTC,ok
-Nub's Nob,nubsnob,MI,USA,Mid,23191,753,27386,706,2026-12-07,2026-12-11 14:23 UTC,ok
-Ober Mountain,obermountain,TN,USA,Mid,57342,1797,32886,394,2026-12-10,2026-12-11 14:23 UTC,ok
-Osler Bluff Ski Club,oslerbluffskiclubofficial,ON,Canada,Mid,4812,579,9188,200,2026-12-08,2026-12-11 14:23 UTC,ok
-Otsego Club,otsegoresort,MI,USA,Mid,4828,1896,6256,30,2026-12-10,2026-12-11 14:23 UTC,ok
-Owl's Head,montowlshead,QC,Canada,Mid,6591,525,8000,68,2026-12-10,2026-12-11 14:23 UTC,ok
-Pajarito Mountain,skipajarito,NM,USA,Mid,9020,2183,7972,138,2026-12-11,2026-12-11 14:23 UTC,ok
-Paoli Peaks,paolipeaks,IN,USA,Mid,8498,1248,3150,44,2026-02-26,2026-12-11 14:23 UTC,ok
-Pats Peak,patspeakskiarea,NH,USA,Mid,22567,3265,12907,152,2026-12-10,2026-12-11 14:23 UTC,ok
-Pebble Creek,pebbleskiarea,ID,USA,Mid,13378,1410,11610,188,2026-11-29,2026-12-11 14:23 UTC,ok
-Peek'n Peak,pknpkresort,NY,USA,Mid,28057,3741,24947,94,2026-12-10,2026-12-11 14:23 UTC,ok
-Pico Mountain,picomtn,VT,USA,Mid,25122,1452,12630,376,2026-12-10,2026-12-11 14:23 UTC,ok
-Pin Rouge,pin_rouge,QC,Canada,Mid,3281,798,,30,2026-12-10,2026-12-11 14:23 UTC,ok
-Pine Creek Ski Area,pine.creek.ski.resort,WY,USA,Mid,2678,354,4467,78,2026-12-08,2026-12-11 14:23 UTC,ok
-Pleasant Mountain,pleasantmtnme,ME,USA,Mid,25216,3497,1701,342,2026-12-08,2026-12-11 14:23 UTC,ok
-Poley Mountain Ski Area,skipoley,NB,Canada,Mid,13602,1637,21273,214,2026-12-10,2026-12-11 14:23 UTC,ok
-Pomerelle,pomerellemountain,ID,USA,Mid,10916,1070,36598,577,2026-12-11,2026-12-11 14:23 UTC,ok
-Powder King Mountain Resort,powderkingmountain,BC,Canada,Mid,15719,1015,13649,38,2026-12-09,2026-12-11 14:23 UTC,ok
-Powder Ridge,powder_ridge,MN,USA,Mid,8578,1315,30954,185,2026-12-10,2026-12-11 14:23 UTC,ok
-Powder Ridge Park,powderridgepark,CT,USA,Mid,38978,3718,19705,20,2026-12-10,2026-12-11 14:23 UTC,ok
-Powderhorn,skipowderhorn,CO,USA,Mid,20462,1814,19327,760,2026-12-11,2026-12-11 14:23 UTC,ok
-Purden Ski Village,skipurden,BC,Canada,Mid,1417,661,4106,16,2026-10-05,2026-12-11 14:23 UTC,ok
-Rabbit Hill Snow Resort,skirabbithill,AB,Canada,Mid,12045,1442,17301,179,2026-12-08,2026-12-11 14:23 UTC,ok
-Ragged Mountain,raggedmtn,NH,USA,Mid,16686,1541,7520,307,2026-12-10,2026-12-11 14:23 UTC,ok
-Red Lodge Mountain,redlodgemountain,MT,USA,Mid,29741,2472,7076,432,2026-12-10,2026-12-11 14:23 UTC,ok
-Red River Ski Area,redriverskiarea,NM,USA,Mid,25789,2644,3946,268,2026-12-06,2026-12-11 14:23 UTC,ok
-Saddleback,saddlebackmaine,ME,USA,Mid,40227,2257,18372,370,2026-12-10,2026-12-11 14:23 UTC,ok
-Sandia Peak,sandia_peak_ski,NM,USA,Mid,8546,257,15610,336,2026-12-11,2026-12-11 14:23 UTC,ok
-Sasquatch Mountain Resort,sasquatchmountainresort,BC,Canada,Mid,18854,1322,9091,81,2026-11-30,2026-12-11 14:23 UTC,ok
-Searchmont Resort,skisearchmont,ON,Canada,Mid,4269,601,21132,184,2026-12-10,2026-12-11 14:23 UTC,ok
-Shames Mountain,shamesmountain,BC,Canada,Mid,11014,463,,16,2026-12-10,2026-12-11 14:23 UTC,ok
-Shanty Creek (Schuss Mountain),shantycreekresort,MI,USA,Mid,15088,3481,23116,33,2026-12-10,2026-12-11 14:23 UTC,ok
-Shawnee Mountain,shawneemountain,PA,USA,Mid,23362,2497,5458,50,2026-12-08,2026-12-11 14:23 UTC,ok
-Showdown,showdownmontana,MT,USA,Mid,38216,1703,18428,600,2026-12-09,2026-12-11 14:23 UTC,ok
-Silver Mountain Resort,silvermountain,ID,USA,Mid,29971,2670,21706,124,2026-12-10,2026-12-11 14:23 UTC,ok
-Sipapu,sipapunm,NM,USA,Mid,17541,2725,15821,236,2026-12-11,2026-12-11 14:23 UTC,ok
-Sir Sam's,sirsamsskiride,ON,Canada,Mid,7363,2352,3379,36,2026-12-10,2026-12-11 14:23 UTC,ok
-Ski Apache,skiapache,NM,USA,Mid,27638,829,3664,105,2026-11-07,2026-12-11 14:23 UTC,ok
-Ski Bradford,ski_bradford,MA,USA,Mid,3792,188,,69,2026-11-16,2026-12-11 14:23 UTC,ok
-Ski Butternut,skibutternut,MA,USA,Mid,27145,2371,,86,2026-12-03,2026-12-11 14:23 UTC,ok
-Ski Cooper,skicooper,CO,USA,Mid,13046,533,9689,260,2026-12-10,2026-12-11 14:23 UTC,ok
-Ski Lakeridge,skilakeridge,ON,Canada,Mid,16424,406,10952,129,2026-12-09,2026-12-11 14:23 UTC,ok
-Ski Land (Mt Aurora),skilandalaska,AK,USA,Mid,4011,1158,5270,76,2026-12-10,2026-12-11 14:23 UTC,ok
-Ski Mont Blanc,ski_mont_blanc,QC,Canada,Mid,9159,810,986,5,2026-12-11,2026-12-11 14:23 UTC,ok
-Ski Montcalm,skimontcalm,QC,Canada,Mid,3426,529,3030,62,2026-12-11,2026-12-11 14:23 UTC,ok
-Ski Saint-Bruno,ski.saint.bruno,QC,Canada,Mid,12427,1180,14008,287,2026-12-09,2026-12-11 14:23 UTC,ok
-Ski Santa Fe,skisantafe,NM,USA,Mid,53576,1804,55660,2364,2026-12-11,2026-12-11 14:23 UTC,ok
-Ski Snowstar,skisnowstar,IL,USA,Mid,2793,614,,2,2026-03-09,2026-12-11 14:23 UTC,ok
-Ski Sundown,skisundown,CT,USA,Mid,21105,1109,4608,50,2026-12-10,2026-12-11 14:23 UTC,ok
-Ski Ward,skiward,MA,USA,Mid,6904,453,9525,76,2026-11-25,2026-12-11 14:23 UTC,ok
-Ski Wentworth,skiwentworth,NS,Canada,Mid,22156,2674,35153,56,2026-12-10,2026-12-11 14:23 UTC,ok
-Smugglers' Notch,smugglersnotchvt,VT,USA,Mid,73331,2918,30442,931,2026-12-09,2026-12-11 14:23 UTC,ok
-Snow King Mountain,snowkingmountain,WY,USA,Mid,21955,813,7527,169,2026-12-11,2026-12-11 14:23 UTC,ok
-Snow Snake,snowsnakeskigolf,MI,USA,Mid,1771,592,712,10,2026-12-10,2026-12-11 14:23 UTC,ok
-Snow Trails,snowtrails,OH,USA,Mid,31637,1144,18530,561,2026-12-08,2026-12-11 14:23 UTC,ok
-Snow Valley Ski Resort,skisnowvalley,ON,Canada,Mid,23181,3605,4062,44,2026-12-10,2026-12-11 14:23 UTC,ok
-Snowriver Mountain Resort,snowrivermountain,MI,USA,Mid,6110,1447,25860,116,2026-12-08,2026-12-11 14:23 UTC,ok
-Snowy Range,snowyrangeski,WY,USA,Mid,11416,1016,,842,2026-12-10,2026-12-11 14:23 UTC,ok
-Soda Springs,skisodasprings,CA,USA,Mid,6558,847,5161,36,2026-11-28,2026-12-11 14:23 UTC,ok
-Soldier Mountain,soldiermountain,ID,USA,Mid,10160,944,2909,27,2026-12-11,2026-12-11 14:23 UTC,ok
-Solitude,solitudemountain,UT,USA,Mid,166001,3257,33873,854,2026-12-10,2026-12-11 14:23 UTC,ok
-Sommet Edelweiss,sommet_edelweiss,QC,Canada,Mid,6477,640,3393,64,2026-12-10,2026-12-11 14:23 UTC,ok
-Sommet Morin Heights,sommet_morin_heights,QC,Canada,Mid,5004,679,4378,18,2026-12-10,2026-12-11 14:23 UTC,ok
-Sommet Olympia,sommet_olympia,QC,Canada,Mid,3639,517,1428,26,2026-12-10,2026-12-11 14:23 UTC,ok
-Spirit Mountain,spiritmtduluth,MN,USA,Mid,25495,3679,5707,128,2026-12-11,2026-12-11 14:23 UTC,ok
-Spring Mountain,springmountainadventures,PA,USA,Mid,6910,913,4461,25,2026-12-09,2026-12-11 14:23 UTC,ok
-Stoneham,stationstoneham,QC,Canada,Mid,15360,729,39146,292,2026-12-10,2026-12-11 14:23 UTC,ok
-Sugar Mountain,skisugar,NC,USA,Mid,64995,663,44712,1625,2026-12-06,2026-12-11 14:23 UTC,ok
-Sunburst,sunburstskihill,WI,USA,Mid,5377,1758,7747,51,2026-12-08,2026-12-11 14:23 UTC,ok
-Sundance,sundanceresort,UT,USA,Mid,102185,3847,23647,1075,2026-12-11,2026-12-11 14:23 UTC,ok
-Sundown Mountain,sundownmountain,IA,USA,Mid,12722,1889,29251,424,2026-12-08,2026-12-11 14:23 UTC,ok
-Sunlight Mountain Resort,sunlightmountainresort,CO,USA,Mid,16709,1862,15322,458,2026-12-09,2026-12-11 14:23 UTC,ok
-Sunridge Ski Area,sunridge,AB,Canada,Mid,8516,1031,6561,107,2026-12-08,2026-12-11 14:23 UTC,ok
-Sunrise Park Resort,sunriseskiaz,AZ,USA,Mid,24567,876,21768,202,2026-12-11,2026-12-11 14:23 UTC,ok
-Swain,swainresort,NY,USA,Mid,6010,1717,3887,104,2026-12-10,2026-12-11 14:23 UTC,ok
-Swiss Valley,skiswissvalley,MI,USA,Mid,6002,2075,30475,120,2026-12-10,2026-12-11 14:23 UTC,ok
-Tahoe Donner Downhill,tahoedonnerassociation,CA,USA,Mid,9886,1664,5449,56,2026-12-10,2026-12-11 14:23 UTC,ok
-Tenney Mountain,skitenney,NH,USA,Mid,10399,800,10727,170,2026-12-09,2026-12-11 14:23 UTC,ok
-Terry Peak,skiterrypeak,SD,USA,Mid,6009,144,16389,250,2026-12-10,2026-12-11 14:23 UTC,ok
-Teton Pass Ski Area,skitetonmt,MT,USA,Mid,5335,224,6377,282,2026-12-10,2026-12-11 14:23 UTC,ok
-The Highlands (Boyne Highlands),highlandsharborsprings,MI,USA,Mid,25708,2688,13775,145,2026-12-10,2026-12-11 14:23 UTC,ok
-The Mountain Top at Grand Geneva,grand_geneva,WI,USA,Mid,37572,2899,9879,84,2026-12-11,2026-12-11 14:23 UTC,ok
-Thunder Ridge,thunderridgeski,NY,USA,Mid,10644,952,,68,2026-12-10,2026-12-11 14:23 UTC,ok
-Timber Ridge,shred_trparks,MI,USA,Mid,,,,,,2026-12-11 14:23 UTC,unavailable: Invalid user id
-Titus Mountain,skititusmtn,NY,USA,Mid,7270,1248,10529,34,2026-12-10,2026-12-11 14:23 UTC,ok
-Troll Resort,trollresort,BC,Canada,Mid,5642,1263,5973,172,2026-12-10,2026-12-11 14:23 UTC,ok
-Trollhaugen,trollhaugentroll,WI,USA,Mid,52925,4897,12736,538,2026-12-09,2026-12-11 14:23 UTC,ok
-Turner Mountain,skiturnermountain,MT,USA,Mid,2061,189,2967,10,2026-12-02,2026-12-11 14:23 UTC,ok
-Tyrol Basin,tyrolbasin,WI,USA,Mid,10856,1857,1934,26,2026-12-11,2026-12-11 15:23 UTC,ok
-Utah Olympic Park,utaholympicpark,UT,USA,Mid,20299,1142,7199,216,2026-12-10,2026-12-11 15:23 UTC,ok
-Val-d'Irène,parcregionaldevaldirene,QC,Canada,Mid,858,45,948,12,2026-05-19,2026-12-11 15:23 UTC,ok
-Villa Olivia,villaolivia_wintersports,IL,USA,Mid,3918,203,,18,2026-12-11,2026-12-11 15:23 UTC,ok
-Vista Ridge,vista.ridge,AB,Canada,Mid,3459,1830,,22,2026-12-11,2026-12-11 15:23 UTC,ok
+Nakiska,nakiskaskiarea,AB,Canada,Mid,22852,1804,9629,232,2026-12-07,2026-12-11 20:23 UTC,ok
+Nordic Mountain,nordicmountain,WI,USA,Mid,7172,1076,15787,421,2026-12-10,2026-12-11 20:23 UTC,ok
+Nordic Valley,nordicvalley,UT,USA,Mid,15036,1053,18898,366,2026-12-11,2026-12-11 20:23 UTC,ok
+Nub's Nob,nubsnob,MI,USA,Mid,23195,753,27429,706,2026-12-07,2026-12-11 20:23 UTC,ok
+Ober Mountain,obermountain,TN,USA,Mid,57375,1798,38255,434,2026-12-11,2026-12-11 20:23 UTC,ok
+Osler Bluff Ski Club,oslerbluffskiclubofficial,ON,Canada,Mid,4812,579,9193,202,2026-12-08,2026-12-11 20:23 UTC,ok
+Otsego Club,otsegoresort,MI,USA,Mid,4827,1896,6350,30,2026-12-10,2026-12-11 20:23 UTC,ok
+Owl's Head,montowlshead,QC,Canada,Mid,6595,525,8002,68,2026-12-10,2026-12-11 20:23 UTC,ok
+Pajarito Mountain,skipajarito,NM,USA,Mid,9027,2183,7982,153,2026-12-11,2026-12-11 20:23 UTC,ok
+Paoli Peaks,paolipeaks,IN,USA,Mid,8498,1248,3152,44,2026-02-26,2026-12-11 20:23 UTC,ok
+Pats Peak,patspeakskiarea,NH,USA,Mid,22577,3265,12928,153,2026-12-10,2026-12-11 20:23 UTC,ok
+Pebble Creek,pebbleskiarea,ID,USA,Mid,13380,1410,11616,188,2026-11-29,2026-12-11 20:23 UTC,ok
+Peek'n Peak,pknpkresort,NY,USA,Mid,28064,3741,25026,94,2026-12-10,2026-12-11 20:23 UTC,ok
+Pico Mountain,picomtn,VT,USA,Mid,25138,1453,16010,384,2026-12-11,2026-12-11 20:23 UTC,ok
+Pin Rouge,pin_rouge,QC,Canada,Mid,3282,798,,30,2026-12-10,2026-12-11 20:23 UTC,ok
+Pine Creek Ski Area,pine.creek.ski.resort,WY,USA,Mid,2681,354,4480,78,2026-12-08,2026-12-11 20:23 UTC,ok
+Pleasant Mountain,pleasantmtnme,ME,USA,Mid,25223,3497,1701,345,2026-12-08,2026-12-11 20:23 UTC,ok
+Poley Mountain Ski Area,skipoley,NB,Canada,Mid,13613,1638,18348,230,2026-12-11,2026-12-11 20:23 UTC,ok
+Pomerelle,pomerellemountain,ID,USA,Mid,10927,1071,36784,590,2026-12-11,2026-12-11 20:23 UTC,ok
+Powder King Mountain Resort,powderkingmountain,BC,Canada,Mid,15742,1015,13811,38,2026-12-09,2026-12-11 20:23 UTC,ok
+Powder Ridge,powder_ridge,MN,USA,Mid,8580,1315,31042,186,2026-12-10,2026-12-11 20:23 UTC,ok
+Powder Ridge Park,powderridgepark,CT,USA,Mid,38980,3719,10923,24,2026-12-11,2026-12-11 20:23 UTC,ok
+Powderhorn,skipowderhorn,CO,USA,Mid,20472,1815,17499,626,2026-12-11,2026-12-11 20:23 UTC,ok
+Purden Ski Village,skipurden,BC,Canada,Mid,1418,661,4106,16,2026-10-05,2026-12-11 20:23 UTC,ok
+Rabbit Hill Snow Resort,skirabbithill,AB,Canada,Mid,12057,1442,17352,180,2026-12-08,2026-12-11 20:23 UTC,ok
+Ragged Mountain,raggedmtn,NH,USA,Mid,16689,1541,7532,310,2026-12-10,2026-12-11 20:23 UTC,ok
+Red Lodge Mountain,redlodgemountain,MT,USA,Mid,29754,2473,5748,434,2026-12-11,2026-12-11 20:23 UTC,ok
+Red River Ski Area,redriverskiarea,NM,USA,Mid,25792,2644,3953,268,2026-12-06,2026-12-11 20:23 UTC,ok
+Saddleback,saddlebackmaine,ME,USA,Mid,40235,2259,17394,306,2026-12-11,2026-12-11 20:23 UTC,ok
+Sandia Peak,sandia_peak_ski,NM,USA,Mid,8559,257,15876,356,2026-12-11,2026-12-11 20:23 UTC,ok
+Sasquatch Mountain Resort,sasquatchmountainresort,BC,Canada,Mid,18856,1322,9106,81,2026-11-30,2026-12-11 20:23 UTC,ok
+Searchmont Resort,skisearchmont,ON,Canada,Mid,4273,601,21265,184,2026-12-10,2026-12-11 20:23 UTC,ok
+Shames Mountain,shamesmountain,BC,Canada,Mid,11019,463,,17,2026-12-10,2026-12-11 20:23 UTC,ok
+Shanty Creek (Schuss Mountain),shantycreekresort,MI,USA,Mid,15088,3481,23411,34,2026-12-10,2026-12-11 20:23 UTC,ok
+Shawnee Mountain,shawneemountain,PA,USA,Mid,23369,2498,5160,46,2026-12-11,2026-12-11 20:23 UTC,ok
+Showdown,showdownmontana,MT,USA,Mid,38225,1703,18452,608,2026-12-09,2026-12-11 20:23 UTC,ok
+Silver Mountain Resort,silvermountain,ID,USA,Mid,29980,2670,21879,124,2026-12-10,2026-12-11 20:23 UTC,ok
+Sipapu,sipapunm,NM,USA,Mid,17543,2725,15839,237,2026-12-11,2026-12-11 20:23 UTC,ok
+Sir Sam's,sirsamsskiride,ON,Canada,Mid,7364,2352,3381,36,2026-12-10,2026-12-11 20:23 UTC,ok
+Ski Apache,skiapache,NM,USA,Mid,27641,829,3666,105,2026-11-07,2026-12-11 20:23 UTC,ok
+Ski Bradford,ski_bradford,MA,USA,Mid,3793,188,,69,2026-11-16,2026-12-11 20:23 UTC,ok
+Ski Butternut,skibutternut,MA,USA,Mid,27148,2372,,90,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Cooper,skicooper,CO,USA,Mid,13051,534,8286,140,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Lakeridge,skilakeridge,ON,Canada,Mid,16426,407,17282,129,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Land (Mt Aurora),skilandalaska,AK,USA,Mid,4011,1158,5288,76,2026-12-10,2026-12-11 20:23 UTC,ok
+Ski Mont Blanc,ski_mont_blanc,QC,Canada,Mid,9158,812,1029,8,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Montcalm,skimontcalm,QC,Canada,Mid,3426,529,3160,62,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Saint-Bruno,ski.saint.bruno,QC,Canada,Mid,12431,1180,14018,288,2026-12-09,2026-12-11 20:23 UTC,ok
+Ski Santa Fe,skisantafe,NM,USA,Mid,53583,1804,55698,2369,2026-12-11,2026-12-11 20:23 UTC,ok
+Ski Snowstar,skisnowstar,IL,USA,Mid,2793,614,,2,2026-03-09,2026-12-11 20:23 UTC,ok
+Ski Sundown,skisundown,CT,USA,Mid,21114,1109,4619,50,2026-12-10,2026-12-11 20:23 UTC,ok
+Ski Ward,skiward,MA,USA,Mid,6906,453,9539,76,2026-11-25,2026-12-11 20:23 UTC,ok
+Ski Wentworth,skiwentworth,NS,Canada,Mid,22158,2674,35188,57,2026-12-10,2026-12-11 20:23 UTC,ok
+Smugglers' Notch,smugglersnotchvt,VT,USA,Mid,73340,2919,23880,828,2026-12-11,2026-12-11 20:23 UTC,ok
+Snow King Mountain,snowkingmountain,WY,USA,Mid,21980,814,7536,169,2026-12-11,2026-12-11 20:23 UTC,ok
+Snow Snake,snowsnakeskigolf,MI,USA,Mid,1771,592,712,10,2026-12-10,2026-12-11 20:23 UTC,ok
+Snow Trails,snowtrails,OH,USA,Mid,31651,1144,18546,561,2026-12-08,2026-12-11 20:23 UTC,ok
+Snow Valley Ski Resort,skisnowvalley,ON,Canada,Mid,23179,3605,4091,44,2026-12-10,2026-12-11 20:23 UTC,ok
+Snowriver Mountain Resort,snowrivermountain,MI,USA,Mid,6112,1447,25879,116,2026-12-08,2026-12-11 20:23 UTC,ok
+Snowy Range,snowyrangeski,WY,USA,Mid,11426,1016,,850,2026-12-10,2026-12-11 20:23 UTC,ok
+Soda Springs,skisodasprings,CA,USA,Mid,6560,847,5162,36,2026-11-28,2026-12-11 20:23 UTC,ok
+Soldier Mountain,soldiermountain,ID,USA,Mid,10169,945,2935,27,2026-12-11,2026-12-11 20:23 UTC,ok
+Solitude,solitudemountain,UT,USA,Mid,166005,3259,33955,703,2026-12-11,2026-12-11 20:23 UTC,ok
+Sommet Edelweiss,sommet_edelweiss,QC,Canada,Mid,6477,640,3394,64,2026-12-10,2026-12-11 20:23 UTC,ok
+Sommet Morin Heights,sommet_morin_heights,QC,Canada,Mid,5006,680,4378,30,2026-12-11,2026-12-11 20:23 UTC,ok
+Sommet Olympia,sommet_olympia,QC,Canada,Mid,3639,517,1428,26,2026-12-10,2026-12-11 20:23 UTC,ok
+Spirit Mountain,spiritmtduluth,MN,USA,Mid,25498,3681,4452,139,2026-12-11,2026-12-11 20:23 UTC,ok
+Spring Mountain,springmountainadventures,PA,USA,Mid,6915,913,4562,25,2026-12-09,2026-12-11 20:23 UTC,ok
+Stoneham,stationstoneham,QC,Canada,Mid,15445,732,39267,293,2026-12-11,2026-12-11 20:23 UTC,ok
+Sugar Mountain,skisugar,NC,USA,Mid,65034,664,44889,1241,2026-12-11,2026-12-11 20:23 UTC,ok
+Sunburst,sunburstskihill,WI,USA,Mid,5383,1759,5922,51,2026-12-11,2026-12-11 20:23 UTC,ok
+Sundance,sundanceresort,UT,USA,Mid,102190,3847,23770,1075,2026-12-11,2026-12-11 20:23 UTC,ok
+Sundown Mountain,sundownmountain,IA,USA,Mid,12728,1889,29294,424,2026-12-08,2026-12-11 20:23 UTC,ok
+Sunlight Mountain Resort,sunlightmountainresort,CO,USA,Mid,16711,1862,15363,458,2026-12-09,2026-12-11 20:23 UTC,ok
+Sunridge Ski Area,sunridge,AB,Canada,Mid,8525,1031,6564,107,2026-12-08,2026-12-11 20:23 UTC,ok
+Sunrise Park Resort,sunriseskiaz,AZ,USA,Mid,24586,877,21819,317,2026-12-11,2026-12-11 20:23 UTC,ok
+Swain,swainresort,NY,USA,Mid,6011,1717,3987,104,2026-12-10,2026-12-11 20:23 UTC,ok
+Swiss Valley,skiswissvalley,MI,USA,Mid,6004,2075,30495,120,2026-12-10,2026-12-11 20:23 UTC,ok
+Tahoe Donner Downhill,tahoedonnerassociation,CA,USA,Mid,9888,1664,5458,56,2026-12-10,2026-12-11 20:23 UTC,ok
+Tenney Mountain,skitenney,NH,USA,Mid,10401,800,10730,170,2026-12-09,2026-12-11 20:23 UTC,ok
+Terry Peak,skiterrypeak,SD,USA,Mid,6029,144,18220,250,2026-12-10,2026-12-11 20:23 UTC,ok
+Teton Pass Ski Area,skitetonmt,MT,USA,Mid,5341,224,6383,282,2026-12-10,2026-12-11 20:23 UTC,ok
+The Highlands (Boyne Highlands),highlandsharborsprings,MI,USA,Mid,25712,2688,14162,146,2026-12-10,2026-12-11 20:23 UTC,ok
+The Mountain Top at Grand Geneva,grand_geneva,WI,USA,Mid,37578,2899,11424,88,2026-12-11,2026-12-11 20:23 UTC,ok
+Thunder Ridge,thunderridgeski,NY,USA,Mid,10646,952,,68,2026-12-10,2026-12-11 20:23 UTC,ok
+Timber Ridge,shred_trparks,MI,USA,Mid,,,,,,2026-12-11 20:23 UTC,unavailable: Invalid user id
+Titus Mountain,skititusmtn,NY,USA,Mid,7273,1248,10664,34,2026-12-10,2026-12-11 20:23 UTC,ok
+Troll Resort,trollresort,BC,Canada,Mid,5646,1265,7514,182,2026-12-11,2026-12-11 20:23 UTC,ok
+Trollhaugen,trollhaugentroll,WI,USA,Mid,52946,4898,12780,543,2026-12-09,2026-12-11 20:23 UTC,ok
+Turner Mountain,skiturnermountain,MT,USA,Mid,2062,189,2968,10,2026-12-02,2026-12-11 20:23 UTC,ok
+Tyrol Basin,tyrolbasin,WI,USA,Mid,10856,1857,1945,26,2026-12-11,2026-12-11 20:23 UTC,ok
+Utah Olympic Park,utaholympicpark,UT,USA,Mid,20301,1144,7220,218,2026-12-11,2026-12-11 20:23 UTC,ok
+Val-d'Irène,parcregionaldevaldirene,QC,Canada,Mid,858,45,948,12,2026-05-19,2026-12-11 20:23 UTC,ok
+Villa Olivia,villaolivia_wintersports,IL,USA,Mid,3920,203,,18,2026-12-11,2026-12-11 20:23 UTC,ok
+Vista Ridge,vista.ridge,AB,Canada,Mid,3459,1830,,22,2026-12-11,2026-12-11 20:23 UTC,ok
 Wachusett Mountain,wachusettmtn,MA,USA,Mid,66626,3274,40061,921,2026-12-08,2026-12-11 15:23 UTC,ok
 Waterville Valley,waterville_valley,NH,USA,Mid,35078,3229,13559,221,2026-12-11,2026-12-11 15:23 UTC,ok
 Welch Village,welchvillage,MN,USA,Mid,17039,2229,14594,298,2026-12-07,2026-12-11 15:23 UTC,ok
