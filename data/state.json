@@ -1111,11 +1111,11 @@
    "website": "http://deermountainvillage.com/"
   },
   "deervalleyresort": {
-   "followers": 270768,
-   "last_checked": "2026-12-20 16:23 UTC",
+   "followers": 270773,
+   "last_checked": "2026-12-20 17:23 UTC",
    "last_post": "2026-12-19",
-   "median_likes": 1342,
-   "median_views": 85961,
+   "median_likes": 1366,
+   "median_views": 86593,
    "posts_total": 4457,
    "status": "ok",
    "website": "https://linktr.ee/DeerValley"
@@ -7766,16 +7766,16 @@
  },
  "cursor": 32,
  "last_run": {
-  "api_calls": 146,
-  "at": "2026-12-20 16:23 UTC",
-  "checked": 146,
-  "new_hits": 1,
+  "api_calls": 1,
+  "at": "2026-12-20 17:23 UTC",
+  "checked": 1,
+  "new_hits": 0,
   "new_mega": 0,
-  "stopped": "near Meta's hourly quota ({'call_count': 60, 'total_cputime': 0, 'total_time': 85}) - continuing next run",
+  "stopped": "near Meta's hourly quota ({'call_count': 60, 'total_cputime': 0, 'total_time': 86}) - continuing next run",
   "usage": {
    "call_count": 60,
    "total_cputime": 0,
-   "total_time": 85
+   "total_time": 86
   },
   "watchlist": 12
  },
@@ -46646,13 +46646,13 @@
   },
   "17945612766394002": {
    "age_days": 4.8,
-   "baseline": 91546,
+   "baseline": 91877,
    "caption": "We\u2019re thrilled to announce our new partnership with CHOMP Donuts! With a shared passion for quality and attention to detail, CHOMP is the perfect community partner for Deer Valley.  Every day this sea",
-   "comments": 19,
+   "comments": 20,
    "first_seen": "2026-12-15 21:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
+   "last_seen": "2026-12-20 17:23 UTC",
    "likes": 558,
    "media_id": "17945612766394002",
    "media_type": "REELS",
@@ -46664,8 +46664,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-15T21:01:28+0000",
-   "value": 24386,
-   "views": 24386
+   "value": 24420,
+   "views": 24420
   },
   "17945624256365256": {
    "age_days": 5.9,
@@ -47110,15 +47110,15 @@
    "viral": "8.7 views per follower"
   },
   "17947110819403060": {
-   "age_days": 0.7,
-   "baseline": 91546,
+   "age_days": 0.8,
+   "baseline": 91877,
    "caption": "Another beautiful day skiing on the east side of Deer Valley.   Our mountain operations team is working hard to open as much terrain as possible. Keep an eye out for an exciting announcement tomorrow\u2026",
    "comments": 24,
    "first_seen": "2026-12-19 23:14 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 1461,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 1503,
    "media_id": "17947110819403060",
    "media_type": "REELS",
    "metric": "views",
@@ -47129,8 +47129,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-19T22:55:06+0000",
-   "value": 56111,
-   "views": 56111
+   "value": 57857,
+   "views": 57857
   },
   "17947183410090843": {
    "age_days": 7.9,
@@ -56153,13 +56153,13 @@
   },
   "17962438035277857": {
    "age_days": 3.6,
-   "baseline": 91546,
+   "baseline": 91877,
    "caption": "More mountain. More terrain to explore.  Tomorrow, December 17, Quincy Express and Northside Express chairlifts will open, along with 10 additional ski runs: Ontario, Lost Boulder, Hawkeye, Lucky Star",
    "comments": 25,
    "first_seen": "2026-12-17 03:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
+   "last_seen": "2026-12-20 17:23 UTC",
    "likes": 1177,
    "media_id": "17962438035277857",
    "media_type": "REELS",
@@ -56171,8 +56171,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-17T03:00:39+0000",
-   "value": 52298,
-   "views": 52298
+   "value": 52351,
+   "views": 52351
   },
   "17962470159330387": {
    "age_days": 1.5,
@@ -69012,14 +69012,14 @@
   },
   "17983739079133948": {
    "age_days": 7.6,
-   "baseline": 1224,
+   "baseline": 1229,
    "caption": "More snow. More mountain. More terrain to explore. A beautiful winter day at Deer Valley. \u2744\ufe0f  \ud83d\udcf7: eric_schramm_photography  \u26f7\ufe0f: loomansn  \u26f7\ufe0f: seanbobbyphillips",
    "comments": 26,
    "first_seen": "2026-12-13 05:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 2374,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 2376,
    "media_id": "17983739079133948",
    "media_type": "FEED",
    "metric": "likes",
@@ -69031,7 +69031,7 @@
    "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/955797304_18667601881030195_3612759434687838162_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BxRnMKDNvsoQ7kNvwHmBw2E&_nc_oc=AdqyJmYIitddUtrFSiRSGnNbeYD0Ixx7Bv4KhL8yz5qZpVrxJsVIzg_dqBPW9ZhGaSE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=CX-c85wPf_rzMvRBNApRhA&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUjvFXSEwIGWDTWRgTZ3q7zf3BJ769v8x7vlKG3delVMQ&oe=6B2B20F3",
    "tier": "Major",
    "timestamp": "2026-12-13T02:47:48+0000",
-   "value": 2374,
+   "value": 2376,
    "views": null
   },
   "17983758582024372": {
@@ -90362,14 +90362,14 @@
   },
   "18025956542969577": {
    "age_days": 2.6,
-   "baseline": 91546,
+   "baseline": 91877,
    "caption": "Conditions off Quincy Express today\ud83d\udc4c   Keep an eye out for more terrain updates\ud83d\udc40  \u26f7\ufe0f austinfeldmanmusic  \ud83d\udcf8 gopro #gopro",
    "comments": 12,
    "first_seen": "2026-12-18 02:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 1205,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 1207,
    "media_id": "18025956542969577",
    "media_type": "REELS",
    "metric": "views",
@@ -90380,8 +90380,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-18T02:15:58+0000",
-   "value": 43139,
-   "views": 43139
+   "value": 43239,
+   "views": 43239
   },
   "18026008277717938": {
    "age_days": 0.7,
@@ -148373,14 +148373,14 @@
    "views": null
   },
   "18112943434946561": {
-   "age_days": 6.0,
-   "baseline": 79333,
+   "age_days": 6.1,
+   "baseline": 79730,
    "caption": "Tycoon ski run opens today, bringing us to 45 open ski runs at Deer Valley. Our Mountain Operations team continues to work tirelessly to open as much terrain as quickly and safely as possible. More mo",
    "comments": 27,
    "first_seen": "2026-12-14 22:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
+   "last_seen": "2026-12-20 17:23 UTC",
    "likes": 1045,
    "media_id": "18112943434946561",
    "media_type": "REELS",
@@ -148392,8 +148392,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-14T15:13:44+0000",
-   "value": 97130,
-   "views": 97130
+   "value": 97161,
+   "views": 97161
   },
   "18112947740255280": {
    "age_days": 6.6,
@@ -164764,28 +164764,28 @@
   },
   "18119479505037311": {
    "age_days": 6.7,
-   "baseline": 79333,
+   "baseline": 79730,
    "caption": "Help us congratulate Ninja on 16 years at Deer Valley\ud83d\udc4f\ud83d\udc3e\u26d1\ufe0f  16 years of service and iconic ear flaps.",
    "comments": 602,
    "first_seen": "2026-12-14 00:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 29113,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 29144,
    "media_id": "18119479505037311",
    "media_type": "REELS",
    "metric": "views",
-   "multiple": 10.5,
+   "multiple": 10.4,
    "permalink": "https://www.instagram.com/reel/Dg6HtEUhVdL/",
    "posted": "2026-12-14",
    "resort": "Deer Valley",
    "state_prov": "UT",
-   "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.82787-15/958136871_18668034403030195_8881926358993646989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Q2qBE0fTIUAQ7kNvwFpoLjC&_nc_oc=AdoJO2dm8JwcdGglVQwuCPm2-o6fPvCQ7MA-J6-FziRf4GzyrMlRKJmPSqDNAaFyCDg&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=m5rmhNtMpnS1A8FxaNTrdQ&_nc_tpa=Q5bMBQJkBEQzJSnz6x6xsyku40U18a_ASWX_PvZgWPmhTen29myHtZMrhupXLutOoVHfU6kcfVUzDY-k6Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXx7lM8h1VOQGwh0dO4bGufKRs8Kk6NqUQhjADbZBO1XQ&oe=6B2DBB0B",
+   "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/958136871_18668034403030195_8881926358993646989_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Q2qBE0fTIUAQ7kNvwFxKcKn&_nc_oc=AdqEyWhYKfKnfmIpnFwyHI7kjGw1PHNjD_flU8cHuVRXGJL4o781k5rYMdPlUuvtEok&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-sUsRZC2wmYxSXWEmqf3TA&_nc_tpa=Q5bMBQLzn9YVUyY4bmG3cznI2iWGTWFT1T5eV9-ae5k8I_DB5QIxlMNGDvSXyOeM_tFBeWg3zsxcEmccIg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUVPs4EuYnlKv46wxJkVgwV23UvLjh0AMwTC-roLivyaA&oe=6B2DF34B",
    "tier": "Major",
    "timestamp": "2026-12-14T00:03:57+0000",
-   "value": 829686,
-   "views": 829686,
-   "viral": "10.5x the account's median views; over 500,000 views; 3.1 views per follower"
+   "value": 830110,
+   "views": 830110,
+   "viral": "10.4x the account's median views; over 500,000 views; 3.1 views per follower"
   },
   "18119482667019047": {
    "age_days": 3.2,
@@ -222123,15 +222123,15 @@
    "views": null
   },
   "18149653375610251": {
-   "age_days": 4.7,
-   "baseline": 79333,
+   "age_days": 4.8,
+   "baseline": 79730,
    "caption": "It\u2019s dumping at Deer Valley\ud83c\udf28\ufe0f  Our Mountain Operations team is working hard to open as much terrain as possible. Stay tuned for more terrain updates in the near future.",
    "comments": 59,
    "first_seen": "2026-12-15 23:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 4441,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 4443,
    "media_id": "18149653375610251",
    "media_type": "REELS",
    "metric": "views",
@@ -222143,8 +222143,8 @@
    "thumb": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958174086_18668976445030195_1110871216490134099_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JqKDEx6bGPYQ7kNvwE1ynaU&_nc_oc=AdozA6SetNe50zJWQ28FbZShzeKnOxrx3N_TC9mAZOXpvKi57Mz6GQFjTjn1f6csv28&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=5ZOtHIfewG0NsxYOWMSNYA&_nc_tpa=Q5bMBQLlGlAGlfEvVfWsneg45ZLRRPxRkvTKD1tqmLBHSoJiv4PVbPns5lzhJELtwDVgxlg9LqGVb3u_lA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQXWHnLjzpI6tedY8CHVUmW-8k8dF8nzU0EStWywFxa3mQ&oe=6B2B032B",
    "tier": "Major",
    "timestamp": "2026-12-15T23:14:31+0000",
-   "value": 138199,
-   "views": 138199
+   "value": 139513,
+   "views": 139513
   },
   "18149665054592556": {
    "age_days": 0.1,
@@ -236877,15 +236877,15 @@
    "views": null
   },
   "18183380749479556": {
-   "age_days": 1.6,
-   "baseline": 84918,
+   "age_days": 1.7,
+   "baseline": 85014,
    "caption": "Carving into the weekend with TedLigety today on Carbenite. A big thank you to our Mountain Operations team for all their hard work getting the mountain in great shape for the weekend.  \ud83d\udcf7: GoPro gopro",
    "comments": 38,
    "first_seen": "2026-12-19 01:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 2167,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 2182,
    "media_id": "18183380749479556",
    "media_type": "REELS",
    "metric": "views",
@@ -236896,8 +236896,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-19T01:13:56+0000",
-   "value": 85961,
-   "views": 85961
+   "value": 86593,
+   "views": 86593
   },
   "18183380926452954": {
    "age_days": 7.8,
@@ -251788,14 +251788,14 @@
   },
   "18296246776289878": {
    "age_days": 3.8,
-   "baseline": 79333,
+   "baseline": 79730,
    "caption": "Deer Valley single-day lift tickets and ikonpass reservations are sold out 12/28-1/1.   Deer Valley limits daily skier capacity to give you the best experience on the mountain. Twice the terrain, half",
    "comments": 32,
    "first_seen": "2026-12-16 23:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 1775,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 1777,
    "media_id": "18296246776289878",
    "media_type": "REELS",
    "metric": "views",
@@ -251804,11 +251804,11 @@
    "posted": "2026-12-16",
    "resort": "Deer Valley",
    "state_prov": "UT",
-   "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/969592173_940785992361624_6216699414038538326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Wmnlxnasx6YQ7kNvwFV8m9z&_nc_oc=AdrORhaN6mqA7Ze3EogDl3B9WGM_BYXgGttc5XhB_ACF4XBLVvAbHKoYbnKGqomcEZs&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=m5rmhNtMpnS1A8FxaNTrdQ&_nc_tpa=Q5bMBQJfJATLY6hYC_N0t42EX4bikCoQ-HFFw9yvIEzPG9hpcIiJEmG72755aPA84BFAPQmshDwzXQtTpw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWVjexxc9hIddjJkmd_3BNPxCnofrt_PCOu7sjjFxvGqA&oe=6B2DC900",
+   "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/969592173_940785992361624_6216699414038538326_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Wmnlxnasx6YQ7kNvwGKv6SU&_nc_oc=Adp-iUxfM4uCKS8oZ1Mx0-W1y6B2e34rEsM9u6OabRUbuQxa-hqW63JCtVWCLPOQCjY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-sUsRZC2wmYxSXWEmqf3TA&_nc_tpa=Q5bMBQKdvcSnK9qGr5wr7iF1c08kUHCUnGZk9BvcJ36G0STJkxVavYKBqW80uaOHf_AvMU6Ba3GmlSEoMA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWc1s73NLb6fPPdx3-QK_VaL-X6ejIgYlkIYEIZfT3FRg&oe=6B2DC900",
    "tier": "Major",
    "timestamp": "2026-12-16T22:00:05+0000",
-   "value": 349869,
-   "views": 349869,
+   "value": 352767,
+   "views": 352767,
    "viral": "5.0x the account's median views"
   },
   "18296735167295110": {
@@ -280828,13 +280828,13 @@
   },
   "18656438833029264": {
    "age_days": 5.8,
-   "baseline": 79333,
+   "baseline": 79730,
    "caption": "Winter is just getting started at Deer Valley and across 70+ destinations worldwide. With more mountain to explore, there\u2019s one last chance to make it all yours.  ikonpass is back on sale through Dece",
    "comments": 9,
    "first_seen": "2026-12-14 22:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
+   "last_seen": "2026-12-20 17:23 UTC",
    "likes": 278,
    "media_id": "18656438833029264",
    "media_type": "REELS",
@@ -280844,11 +280844,11 @@
    "posted": "2026-12-14",
    "resort": "Deer Valley",
    "state_prov": "UT",
-   "thumb": "https://scontent-dfw5-1.cdninstagram.com/v/t51.71878-15/956076694_2095143217854388_27514437651469588_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LHmh3H5nlkIQ7kNvwHwHeb8&_nc_oc=AdrpRqdF7S1Hsj6w6OgUkqrtqmCk9eTQ47FnCzy-WGZQkysxw3O5cAEcvVldH2GzFAc&_nc_zt=23&_nc_ht=scontent-dfw5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=m5rmhNtMpnS1A8FxaNTrdQ&_nc_tpa=Q5bMBQJCp6fQbJhHigvvgNqzqCyh1TcS605IzK9LnKLjjhLPXyPFpgGLcct1K7ZblUpP8qvn2WW9Yeb-jA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWc5i3B_OmPsLwbmqNMkOTqKaOpCgGbKz7O4cWrfNvciw&oe=6B2DC9F6",
+   "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/956076694_2095143217854388_27514437651469588_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LHmh3H5nlkIQ7kNvwFqRlLc&_nc_oc=AdrkZoElWN6jRriyGcvCNy8SYEy62kMTGF-yPFMfPt9g_ZBYD-z9tMDCYLjVaMfr7xI&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-sUsRZC2wmYxSXWEmqf3TA&_nc_tpa=Q5bMBQIyJyIcBQLF3wZUn2cGxL8Hio52QopcMYWbN7a10iblWfajCfG_cn2_SE-KyTaXlfNjGGLuVJVyFg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUjReF6K3aPDMdPK1Kq79NKBhhksF2lHnBDUp3N8NCnNA&oe=6B2DC9F6",
    "tier": "Major",
    "timestamp": "2026-12-14T21:06:21+0000",
-   "value": 211563,
-   "views": 211563
+   "value": 211583,
+   "views": 211583
   },
   "18656458507032797": {
    "age_days": 18.9,
@@ -281271,15 +281271,15 @@
    "views": null
   },
   "18657695353021244": {
-   "age_days": 2.5,
-   "baseline": 91546,
+   "age_days": 2.6,
+   "baseline": 91877,
    "caption": "More mountain to explore. Keetley Express and the Deer Valley East Village Gondola mid-station open tomorrow, December 18, along with four additional ski runs.   See you on the slopes! \u26f7\ufe0f",
    "comments": 31,
    "first_seen": "2026-12-18 03:23 UTC",
-   "followers": 270768,
+   "followers": 270773,
    "handle": "deervalleyresort",
-   "last_seen": "2026-12-20 16:23 UTC",
-   "likes": 1224,
+   "last_seen": "2026-12-20 17:23 UTC",
+   "likes": 1229,
    "media_id": "18657695353021244",
    "media_type": "REELS",
    "metric": "views",
@@ -281290,8 +281290,8 @@
    "state_prov": "UT",
    "tier": "Major",
    "timestamp": "2026-12-18T03:16:13+0000",
-   "value": 72705,
-   "views": 72705
+   "value": 72868,
+   "views": 72868
   },
   "18657733948018830": {
    "age_days": 11.5,
