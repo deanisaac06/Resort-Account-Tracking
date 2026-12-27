@@ -2753,11 +2753,11 @@
    "website": "http://www.oakmountainski.com/"
   },
   "obermountain": {
-   "followers": 58215,
-   "last_checked": "2026-12-27 02:23 UTC",
+   "followers": 58216,
+   "last_checked": "2026-12-27 03:23 UTC",
    "last_post": "2026-12-24",
-   "median_likes": 432,
-   "median_views": 39452,
+   "median_likes": 433,
+   "median_views": 39476,
    "posts_total": 1803,
    "status": "ok",
    "website": "https://www.obergatlinburg.com/"
@@ -8241,18 +8241,18 @@
  },
  "cursor": 334,
  "last_run": {
-  "api_calls": 122,
-  "at": "2026-12-27 02:23 UTC",
-  "checked": 122,
-  "new_hits": 3,
+  "api_calls": 1,
+  "at": "2026-12-27 03:23 UTC",
+  "checked": 1,
+  "new_hits": 0,
   "new_mega": 0,
-  "stopped": "near Meta's hourly quota ({'call_count': 50, 'total_cputime': 0, 'total_time': 85}) - continuing next run",
+  "stopped": "near Meta's hourly quota ({'call_count': 50, 'total_cputime': 0, 'total_time': 86}) - continuing next run",
   "usage": {
    "call_count": 50,
    "total_cputime": 0,
-   "total_time": 85
+   "total_time": 86
   },
-  "watchlist": 10
+  "watchlist": 11
  },
  "posts": {
   "17865864546695532": {
@@ -28717,13 +28717,13 @@
   },
   "17915919639575115": {
    "age_days": 23.2,
-   "baseline": 41476,
+   "baseline": 41512,
    "caption": "\u26f7\ufe0f It's a great day to ski in Tennessee! \ud83c\udfc2  \ud83c\udf28\ufe0f Ober has been open since November 20 and remains OPEN, despite the warmer weather. An additional trail just opened yesterday, Upper Castle Run, adding to",
    "comments": 18,
    "first_seen": "2026-12-04 05:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 493,
    "media_id": "17915919639575115",
    "media_type": "REELS",
@@ -28736,8 +28736,8 @@
    "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/942924708_18669728182008723_9012782220236705419_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bILx8zp9qSEQ7kNvwHrxEeN&_nc_oc=Adqz3o-SEMC8gAAyGh244oAwzp5qoiejZXwEaSZzVflcFZ837GkqcAvmmDDDaH85Rs4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=bxzgUfhaQWFgb5ZgcrZubw&_nc_tpa=Q5bMBQLmVUizzJ_jKgNknbWs4ftlzAwJ51byj08v-Zekds4Ht_b34Fu5l6BIoocOlqgviLAfcsULQxlu7A&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUUExAl5iqWigEAgqrS2ncNX37F7eXIVzY98as0RXjrmg&oe=6B196C5D",
    "tier": "Mid",
    "timestamp": "2026-12-03T22:27:41+0000",
-   "value": 39452,
-   "views": 39452
+   "value": 39476,
+   "views": 39476
   },
   "17915928600490480": {
    "age_days": 29.8,
@@ -40892,15 +40892,15 @@
    "views": null
   },
   "17923696491459580": {
-   "age_days": 12.2,
+   "age_days": 12.3,
    "baseline": 434,
    "caption": "\ud83d\udea8 Winter Operations Update \ud83d\udea8\r \r We are happy to report that Ober Gatlinburg remains OPEN daily. \u2744\ufe0f\ud83c\udfbf\r \r Thanks to months of continuous snowmaking, major investments in infrastructure, and another fresh",
    "comments": 9,
    "first_seen": "2026-12-15 02:19 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
-   "likes": 431,
+   "last_seen": "2026-12-27 03:23 UTC",
+   "likes": 432,
    "media_id": "17923696491459580",
    "media_type": "FEED",
    "metric": "likes",
@@ -40911,7 +40911,7 @@
    "state_prov": "TN",
    "tier": "Mid",
    "timestamp": "2026-12-14T20:56:12+0000",
-   "value": 431,
+   "value": 432,
    "views": null
   },
   "17923707777460003": {
@@ -79341,13 +79341,13 @@
   },
   "17989783992120705": {
    "age_days": 16.2,
-   "baseline": 48232,
+   "baseline": 48261,
    "caption": "\u2744\ufe0f The Southeast's only open ski resort is right here in the Smokies.  After more than a month of snowmaking and one incredible start to winter, Ober is open DAILY for skiing, snowboarding, and snow t",
    "comments": 11,
    "first_seen": "2026-12-11 00:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 349,
    "media_id": "17989783992120705",
    "media_type": "REELS",
@@ -79359,8 +79359,8 @@
    "state_prov": "TN",
    "tier": "Mid",
    "timestamp": "2026-12-10T22:21:33+0000",
-   "value": 22256,
-   "views": 22256
+   "value": 22272,
+   "views": 22272
   },
   "17989844130001387": {
    "age_days": 17.8,
@@ -85858,15 +85858,15 @@
    "views": null
   },
   "17999616989839699": {
-   "age_days": 15.4,
-   "baseline": 32696,
+   "age_days": 15.5,
+   "baseline": 32727,
    "caption": "\ud83c\udf28\ufe0f Wake up. Fresh snow. Repeat. \u2744\ufe0f  Overnight snowfall brought about 2 inches of fresh snow to the top of Mount Harrison and a fresh coating across the mountain.  \ud83c\udfbf Skiing Open Daily \ud83c\udfc2 Snowboarding Op",
    "comments": 15,
    "first_seen": "2026-12-11 20:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
-   "likes": 1467,
+   "last_seen": "2026-12-27 03:23 UTC",
+   "likes": 1468,
    "media_id": "17999616989839699",
    "media_type": "REELS",
    "metric": "views",
@@ -85875,11 +85875,11 @@
    "posted": "2026-12-11",
    "resort": "Ober Mountain",
    "state_prov": "TN",
-   "thumb": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/945400203_18672171712008723_6930565791948509208_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=T1HNYOUWd6cQ7kNvwHfbN_F&_nc_oc=AdoRyjt96nnmrn5W8AiU9H4pZUVBvPl3qp5XZAEVkM9Dl0vz_Prx4ZxlhlbspKnJ5qE&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pXdUzD1rMkhDX7jAVzp3vQ&_nc_tpa=Q5bMBQK8mkh5WmNakuOnIzZjNstF74ZSsRNiMlkyWhm0hXvFAEGnAwZd6WdbSwJINQf8J9Yi46Z1wfC13g&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQY4PDOB28Gl3ATv_81H2h5NZ9BYpcaijNbaPQtjqD2JRw&oe=6B3651B1",
+   "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/945400203_18672171712008723_6930565791948509208_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=T1HNYOUWd6cQ7kNvwE4gzZf&_nc_oc=AdpKpd81fU58FftXzNzz4xX5gj0xejFEb4qq5Fnhy_wPIe6lTfIw90DsPJZe-TbsjL0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=RiNp83la41YsVuIli4sXaA&_nc_tpa=Q5bMBQKt8IRtIax-228PjSNCCC0CTGQV37KomRlOI9lwPWTubrEMbbz3h0PpYsBJsG8VcrrXU47UBnPn7Q&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZJXDtEGqqZAKZ28shQ_5PqhW5tbh6goUshuAEbcdPYpQ&oe=6B3651B1",
    "tier": "Mid",
    "timestamp": "2026-12-11T16:25:02+0000",
-   "value": 205129,
-   "views": 205129,
+   "value": 205201,
+   "views": 205201,
    "viral": "6.3x the account's median views; 3.5 views per follower"
   },
   "17999656440022934": {
@@ -175808,13 +175808,13 @@
   },
   "18117315137335714": {
    "age_days": 11.0,
-   "baseline": 32696,
+   "baseline": 32727,
    "caption": "\ud83d\udea8Full Snowmaking has Commenced!\u2744\ufe0f  Tonight, for the first time this season, we have finally been able to fire up our new pumps and push our snowmaking output to its potential. Get ready for more snow,",
    "comments": 27,
    "first_seen": "2026-12-16 03:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 893,
    "media_id": "18117315137335714",
    "media_type": "REELS",
@@ -175827,8 +175827,8 @@
    "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958273927_18674439028008723_3174242228618620886_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bZ4XguFxM98Q7kNvwG79-kC&_nc_oc=AdrxXzIrj9-G02DNTDEHrJ_t3vyt8SGz2bPuCUAs3r7tzyf3yP26vpMrtz3ubfyAbb8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=xbbXA6tu0WuQ8UGTLRzE3w&_nc_tpa=Q5bMBQLH0efbGRaCgtaPN2aqheVOuqlbzS70SMpWYoMGDB_WY27Cl1Q_FJlKTW9D-GXfQKdMu5NtptvL9A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWuPo54C8lZ5yfmNd5l7adbs3wi16uVcdJusp55G_Ko2w&oe=6B32D49F",
    "tier": "Mid",
    "timestamp": "2026-12-16T03:01:02+0000",
-   "value": 57012,
-   "views": 57012
+   "value": 57046,
+   "views": 57046
   },
   "18117319016231067": {
    "age_days": 3.0,
@@ -183129,14 +183129,14 @@
    "views": null
   },
   "18119547974176003": {
-   "age_days": 21.8,
+   "age_days": 21.9,
    "baseline": 434,
    "caption": "\ud83c\udf84 Ober was proud to be a part of the annual Fantasy of Lights Christmas Parade.\r \r So many wonderfully decorated floats made their way down the Gatlinburg Parkway, watched by thousands of visitors who",
    "comments": 5,
    "first_seen": "2026-12-05 08:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 381,
    "media_id": "18119547974176003",
    "media_type": "FEED",
@@ -209163,28 +209163,28 @@
   },
   "18128345491980627": {
    "age_days": 2.2,
-   "baseline": 32696,
+   "baseline": 32727,
    "caption": "\ud83c\udf84\u2728 One last ride before the BIG night!  Santa was spotted catching his final ride up to Ober Gatlinburg aboard thegatlinburgtram before heading back to the North Pole to prepare for his Christmas Eve ",
    "comments": 28,
    "first_seen": "2026-12-25 04:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
-   "likes": 2977,
+   "last_seen": "2026-12-27 03:23 UTC",
+   "likes": 2978,
    "media_id": "18128345491980627",
    "media_type": "REELS",
    "metric": "views",
-   "multiple": 38.2,
+   "multiple": 38.3,
    "permalink": "https://www.instagram.com/reel/DhWNcCwlEgA/",
    "posted": "2026-12-24",
    "resort": "Ober Mountain",
    "state_prov": "TN",
-   "thumb": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958331436_18678291136008723_4619103880692225137_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzIifQ%3D%3D&_nc_ohc=5J-olTEH1EYQ7kNvwEf6rZM&_nc_oc=AdoFCUuW4HPUV0E5h9-HoH5RjGR3jT68m5gIbUhQ1_rqRQ5A-IXBB0MZpjL711k5Owg&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=pXdUzD1rMkhDX7jAVzp3vQ&_nc_tpa=Q5bMBQLry2GqMlhqpoicAgGfC76IJfm-BWL3aA4w1pzGpruUer1BvTb_gDC5nNgJSXksELdLLQP-G9Ed4g&_nc_ct=FQQlBhUILDwVChUEAAAA&oh=00_AQYD_QReKifx5hld_I3cpozZbbuKRNlSRswkLIhfEAO72g&oe=6B3638D4",
+   "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958331436_18678291136008723_4619103880692225137_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=5J-olTEH1EYQ7kNvwFzOVHR&_nc_oc=AdqTqc8LeoEe0eFhbsEspauHzkzFsarBP4aD03Btihuw0PtnGXRBXcua9-51t7HulR4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=RiNp83la41YsVuIli4sXaA&_nc_tpa=Q5bMBQJ6KyKUoj_xi3_2BcGWMk92m6nj8TBz58AVVPoEmz0yPE3GjhjVNyW22gRpjOkwND8GRdeMJST31w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbEZz1OfC_FhoxWtn5vdHWeZLZywwtsSy-gveCtE_0UOA&oe=6B367114",
    "tier": "Mid",
    "timestamp": "2026-12-24T21:51:57+0000",
-   "value": 1249837,
-   "views": 1249837,
-   "viral": "38.2x the account's median views; over 500,000 views; 21.5 views per follower"
+   "value": 1252234,
+   "views": 1252234,
+   "viral": "38.3x the account's median views; over 500,000 views; 21.5 views per follower"
   },
   "18128355781945369": {
    "age_days": 4.1,
@@ -219583,13 +219583,13 @@
   },
   "18133547296869772": {
    "age_days": 27.3,
-   "baseline": 431,
+   "baseline": 432,
    "caption": "\ud83c\udfbf The best turns just might be after dark \ud83c\udf19  There's nothing quite like carving turns under the lights and enjoying the magic of night skiing and snowboarding at Ober Gatlinburg. Whether you're squeez",
    "comments": 4,
    "first_seen": "2026-11-29 20:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 434,
    "media_id": "18133547296869772",
    "media_type": "FEED",
@@ -243145,13 +243145,13 @@
   },
   "18145225036747066": {
    "age_days": 8.1,
-   "baseline": 48232,
+   "baseline": 48261,
    "caption": "\ud83d\udef7\u2744\ufe0f SANTA SIGHTING ALERT! \ud83c\udf85 \ud83d\udea8   Looks like Santa traded his sleigh for a snow tube! \ud83d\udc40   Rumor has it that Santa has been secretly training at Ober Gatlinburg for Christmas, and we finally caught him i",
    "comments": 6,
    "first_seen": "2026-12-19 07:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 369,
    "media_id": "18145225036747066",
    "media_type": "REELS",
@@ -243163,8 +243163,8 @@
    "state_prov": "TN",
    "tier": "Mid",
    "timestamp": "2026-12-19T00:04:45+0000",
-   "value": 25941,
-   "views": 25941
+   "value": 25978,
+   "views": 25978
   },
   "18145251583615895": {
    "age_days": 19.6,
@@ -282390,13 +282390,13 @@
   },
   "18346189564273619": {
    "age_days": 24.1,
-   "baseline": 48232,
+   "baseline": 48261,
    "caption": "\ud83c\udf85 The secret is out - Santa's Southern Training Grounds are right here in Tennessee.  Since 1962, Santa Claus has quietly traveled to Ober Gatlinburg each winter to prepare for the biggest night of th",
    "comments": 7,
    "first_seen": "2026-12-03 02:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 183,
    "media_id": "18346189564273619",
    "media_type": "REELS",
@@ -282408,8 +282408,8 @@
    "state_prov": "TN",
    "tier": "Mid",
    "timestamp": "2026-12-02T23:48:07+0000",
-   "value": 10694,
-   "views": 10694
+   "value": 10701,
+   "views": 10701
   },
   "18346240474302648": {
    "age_days": 6.7,
@@ -313695,14 +313695,14 @@
    "views": null
   },
   "18660467284023377": {
-   "age_days": 6.3,
-   "baseline": 431,
+   "age_days": 6.4,
+   "baseline": 432,
    "caption": "\ud83d\udea8 Upper Bear and Challenge Lift NOW OPEN! \u2744\ufe0f  Just in time for Christmas week: Upper Bear and the Challenge Lift to access the higher terrain are now open! Get ready to ride more terrain and enjoy mor",
    "comments": 12,
    "first_seen": "2026-12-20 21:23 UTC",
-   "followers": 58215,
+   "followers": 58216,
    "handle": "obermountain",
-   "last_seen": "2026-12-27 02:23 UTC",
+   "last_seen": "2026-12-27 03:23 UTC",
    "likes": 519,
    "media_id": "18660467284023377",
    "media_type": "FEED",
