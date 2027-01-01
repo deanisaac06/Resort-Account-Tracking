@@ -3247,11 +3247,11 @@
    "status": "unavailable: Invalid user id"
   },
   "sierra_at_tahoe": {
-   "followers": 80136,
-   "last_checked": "2027-01-01 04:23 UTC",
+   "followers": 80146,
+   "last_checked": "2027-01-01 05:23 UTC",
    "last_post": "2026-12-31",
    "median_likes": 1036,
-   "median_views": 26132,
+   "median_views": 26159,
    "posts_total": 2068,
    "status": "ok",
    "website": "https://linktr.ee/sierra_at_tahoe"
@@ -8651,18 +8651,18 @@
  },
  "cursor": 50,
  "last_run": {
-  "api_calls": 106,
-  "at": "2027-01-01 04:23 UTC",
-  "checked": 106,
-  "new_hits": 1,
+  "api_calls": 1,
+  "at": "2027-01-01 05:23 UTC",
+  "checked": 1,
+  "new_hits": 0,
   "new_mega": 0,
-  "stopped": "near Meta's hourly quota ({'call_count': 43, 'total_cputime': 0, 'total_time': 85}) - continuing next run",
+  "stopped": "near Meta's hourly quota ({'call_count': 44, 'total_cputime': 0, 'total_time': 86}) - continuing next run",
   "usage": {
-   "call_count": 43,
+   "call_count": 44,
    "total_cputime": 0,
-   "total_time": 85
+   "total_time": 86
   },
-  "watchlist": 13
+  "watchlist": 14
  },
  "posts": {
   "17849812818697313": {
@@ -41717,14 +41717,14 @@
    "views": 20016
   },
   "17922493584490408": {
-   "age_days": 4.2,
-   "baseline": 1053,
+   "age_days": 4.3,
+   "baseline": 1054,
    "caption": "Deep snow, happy faces and a whole lot of hooting and hollering today!",
    "comments": 6,
    "first_seen": "2026-12-28 00:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
+   "last_seen": "2027-01-01 05:23 UTC",
    "likes": 357,
    "media_id": "17922493584490408",
    "media_type": "FEED",
@@ -65569,13 +65569,13 @@
   },
   "17961408594337490": {
    "age_days": 6.3,
-   "baseline": 24478,
+   "baseline": 24500,
    "caption": "The goods were GOOD today \u2744\ufe0f",
    "comments": 9,
    "first_seen": "2026-12-26 02:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
+   "last_seen": "2027-01-01 05:23 UTC",
    "likes": 515,
    "media_id": "17961408594337490",
    "media_type": "REELS",
@@ -65587,8 +65587,8 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-25T21:26:50+0000",
-   "value": 27787,
-   "views": 27787
+   "value": 27818,
+   "views": 27818
   },
   "17961456882259697": {
    "age_days": 17.8,
@@ -91799,29 +91799,29 @@
   },
   "17999521875098019": {
    "age_days": 1.6,
-   "baseline": 24478,
+   "baseline": 24500,
    "caption": "Live look from the mountain: We\u2019ve received nearly 3 FEET (yes, you read that correctly) of new snow overnight at the summit, with noaa estimating another 2 feet+ in the next 24 hours \u2744\ufe0f\u2744\ufe0f  Remember: ",
    "comments": 157,
    "first_seen": "2026-12-30 19:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 20465,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 20482,
    "media_id": "17999521875098019",
    "media_type": "REELS",
    "mega_alerted": "2026-12-30 23:23 UTC",
    "metric": "views",
-   "multiple": 184.4,
+   "multiple": 184.7,
    "permalink": "https://www.instagram.com/reel/Dhk5tpqxVrB/",
    "posted": "2026-12-30",
    "resort": "Sierra-at-Tahoe",
    "state_prov": "CA",
-   "thumb": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/976209129_18665347873046154_8082654040719081930_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wyWxvL_FenkQ7kNvwHzBgZD&_nc_oc=Adrk0jUItpY2q3_iSpiAIDn-4LphuPJeywv_LtAEjIzDz_9rVxvK7F_2RmAtYgbD1xg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=x_CqOt-yC7ueXQI5oJDGFA&_nc_tpa=Q5bMBQJ_MBfVPClle1VGLR3w7F89NVQF3e57aCeeYgbWAvMSXbdC2gxpeoht7Kve9TLv-1oVHWA9ev7TgA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQbihN5syh37LSYLXXpDbdgGE9ex28qsaXWcX8al72ZuKQ&oe=6B3D161E",
+   "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/976209129_18665347873046154_8082654040719081930_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=wyWxvL_FenkQ7kNvwFBx-Wb&_nc_oc=AdqMv2l7HKyAsKghR8kJnqCdJ1OcGCaWk9cdU1_Xec55xewuPBt9FgsrrYzzpBML384&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=h4ITUfUpxtMtcMDKqJtidg&_nc_tpa=Q5bMBQJMOPVC2fWn-mx-hlNkMN_w2-Pe2PwzmHS32uLVK4-vefSVvI50DEhlQ7KQvrAgELixU0vQqVqX0Q&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQY3786qxQBAEdZUYHvbKk4gPmsOEdB7okXTNichkGmtbw&oe=6B3D161E",
    "tier": "Major",
    "timestamp": "2026-12-30T14:48:26+0000",
-   "value": 4514355,
-   "views": 4514355,
-   "viral": "184.4x the account's median views; over 500,000 views; 56.3 views per follower"
+   "value": 4525551,
+   "views": 4525551,
+   "viral": "184.7x the account's median views; over 500,000 views; 56.5 views per follower"
   },
   "17999533209109994": {
    "age_days": 13.8,
@@ -120333,15 +120333,15 @@
    "views": 17684
   },
   "18045844832842412": {
-   "age_days": 8.3,
-   "baseline": 27787,
+   "age_days": 8.4,
+   "baseline": 27818,
    "caption": "New partnership, new feature! We\u2019re stoked to have protec backing the sierraplaygrounds and bringing some fresh steel to the park setup. sababa_life and log__boy_ wasted no time showing the new kink r",
    "comments": 12,
    "first_seen": "2026-12-23 21:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 558,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 559,
    "media_id": "18045844832842412",
    "media_type": "REELS",
    "metric": "views",
@@ -120352,8 +120352,8 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-23T20:31:03+0000",
-   "value": 21872,
-   "views": 21872
+   "value": 21889,
+   "views": 21889
   },
   "18045869102844952": {
    "age_days": 9.6,
@@ -134310,15 +134310,15 @@
    "views": 41105
   },
   "18082318172460836": {
-   "age_days": 5.5,
+   "age_days": 5.6,
    "baseline": 1019,
    "caption": "\ud83d\udea8Operations Update\ud83d\udea8   While the snow has yet to arrive, we are already experiencing gusts up to 45 MPH this morning with a foot+ of fresh snow in the forecast today.   We are expected all lifts but Ea",
    "comments": 11,
    "first_seen": "2026-12-26 22:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 1687,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 1688,
    "media_id": "18082318172460836",
    "media_type": "FEED",
    "metric": "likes",
@@ -134330,7 +134330,7 @@
    "thumb": "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/978679171_18663746485046154_5402071134383792054_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=qDoAr7VSau4Q7kNvwG3iuNI&_nc_oc=Adpaz8MW5mCNRHyFb01PzllEW6LLU33hxf_8Hf8ijRKuF7nApLgz-3N--5K4z6_oYW8&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=oHGbJpjV9aP6rCg2kLI-lw&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYM_73ZoMgui1d_2NhaEBQ6AlHBldCqPRrqthoyKgbu1g&oe=6B3CA0DC",
    "tier": "Major",
    "timestamp": "2026-12-26T15:57:11+0000",
-   "value": 1687,
+   "value": 1688,
    "views": null
   },
   "18082340762759038": {
@@ -136229,14 +136229,14 @@
    "views": null
   },
   "18083695784574123": {
-   "age_days": 7.2,
-   "baseline": 27787,
+   "age_days": 7.3,
+   "baseline": 27818,
    "caption": "Last blue skies before Santa brings the goods!! \u2744\ufe0f\ud83c\udf84 With snow in the forecast, here\u2019s what to expect:  \u26f7\ufe0f Pow. Pow. And more pow. opensnow is calling for 25\u201d by Sunday and up to 6 FEET of snow by the ",
    "comments": 10,
    "first_seen": "2026-12-25 00:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
+   "last_seen": "2027-01-01 05:23 UTC",
    "likes": 358,
    "media_id": "18083695784574123",
    "media_type": "REELS",
@@ -136248,8 +136248,8 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-24T23:06:25+0000",
-   "value": 21719,
-   "views": 21719
+   "value": 21739,
+   "views": 21739
   },
   "18083704454425494": {
    "age_days": 12.1,
@@ -269766,15 +269766,15 @@
    "views": null
   },
   "18152967937587598": {
-   "age_days": 0.3,
-   "baseline": 24478,
+   "age_days": 0.4,
+   "baseline": 24500,
    "caption": "\ud83d\udea8 Operations Update \ud83d\udea8 \u00a0 Sierra-at-Tahoe will remain CLOSED tomorrow, Friday, Jan. 1, 2027, with the goal of reopening on Saturday, Jan. 2, conditions permitting. \u00a0 We\u2019ve received over four feet of sno",
    "comments": 46,
    "first_seen": "2026-12-31 21:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 2180,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 2227,
    "media_id": "18152967937587598",
    "media_type": "REELS",
    "metric": "views",
@@ -269783,11 +269783,11 @@
    "posted": "2026-12-31",
    "resort": "Sierra-at-Tahoe",
    "state_prov": "CA",
-   "thumb": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/991972876_18665981380046154_1553370781340388330_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AXn7furlgh4Q7kNvwGbOPCN&_nc_oc=AdpM-4CVfno1N_O8CabK-hYKYqjef2qmzQQY3rWTznlXRA3BOTivvlINTaivFct8QAo&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=x_CqOt-yC7ueXQI5oJDGFA&_nc_tpa=Q5bMBQLUylzkv4mtFqy0Esyo7lJJN8EE5sYhH-PHgt-pWGn1ZVbfB_lihz_ZpcZyJuSSy8YHMOGiIrPKZg&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYMGewmGb46jWPJ44knMlkZ5i_NG10oz88QHAdw9UvBHw&oe=6B3CE58A",
+   "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/991972876_18665981380046154_1553370781340388330_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=AXn7furlgh4Q7kNvwEruSF6&_nc_oc=Adq2DgjohdbNZx3WeA5FV-LF9yOBpb-NooTbAVXMmh2QOuYQshpu9MxFZWsPUb4zfJs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=h4ITUfUpxtMtcMDKqJtidg&_nc_tpa=Q5bMBQIzzFfAKCkfDYRRhpU4N7iQ7pojvf_-yU-L9MST8GKrgc-IBOEa5D9bEQzE-zTAoON_wfEXPYw7VA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZCT1me1b5-AIaBpg4g0wy_hheOe9_B3HEBSo85TlWmgg&oe=6B3D1DCA",
    "tier": "Major",
    "timestamp": "2026-12-31T20:44:13+0000",
-   "value": 79559,
-   "views": 79559
+   "value": 82070,
+   "views": 82070
   },
   "18152983369570089": {
    "age_days": 23.8,
@@ -282164,14 +282164,14 @@
    "views": null
   },
   "18177439165479658": {
-   "age_days": 5.3,
-   "baseline": 27787,
+   "age_days": 5.4,
+   "baseline": 27818,
    "caption": "Fresh hats have entered the chat \ud83e\udde2\u00a0 \u00a0 We\u2019ve got some old-school throwback styles to celebrate 80 years of Sierra, plus a few fresh looks in the mix.   All available now in Sierra Mountain Sports! Don\u2019",
    "comments": 13,
    "first_seen": "2026-12-26 22:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
+   "last_seen": "2027-01-01 05:23 UTC",
    "likes": 429,
    "media_id": "18177439165479658",
    "media_type": "REELS",
@@ -282183,8 +282183,8 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-26T20:15:16+0000",
-   "value": 24478,
-   "views": 24478
+   "value": 24500,
+   "views": 24500
   },
   "18177580792458598": {
    "age_days": 16.6,
@@ -299386,15 +299386,15 @@
    "views": null
   },
   "18237221107335228": {
-   "age_days": 4.5,
+   "age_days": 4.6,
    "baseline": 1019,
    "caption": "\ud83d\udea8 Operations Update \ud83d\udea8  26 inches of fresh snow in the past 24 hours and it\u2019s going to be an incredible day! \ud83e\udd18\u2744\ufe0f  Conditions permitting, we\u2019re looking at 8 lifts spinning, 43 trails open and 19 groomed",
    "comments": 15,
    "first_seen": "2026-12-27 19:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 1053,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 1054,
    "media_id": "18237221107335228",
    "media_type": "FEED",
    "metric": "likes",
@@ -299405,7 +299405,7 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-27T15:40:47+0000",
-   "value": 1053,
+   "value": 1054,
    "views": null
   },
   "18237667201331441": {
@@ -307712,19 +307712,19 @@
    "views": null
   },
   "18357755875264076": {
-   "age_days": 1.3,
+   "age_days": 1.4,
    "baseline": 1019,
    "caption": "\ud83d\udea8 Operations Update \ud83d\udea8 \u00a0 Sierra-at-Tahoe will remain CLOSED tomorrow, Thursday, Dec. 31, for the safety of our guests and employees. \u00a0 It\u2019s a gnarly one out there. As forecasted, this storm cycle has b",
    "comments": 28,
    "first_seen": "2026-12-30 21:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 2088,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 2092,
    "media_id": "18357755875264076",
    "media_type": "FEED",
    "metric": "likes",
-   "multiple": 2.0,
+   "multiple": 2.1,
    "permalink": "https://www.instagram.com/p/DhljW59kkAF/",
    "posted": "2026-12-30",
    "resort": "Sierra-at-Tahoe",
@@ -307732,7 +307732,7 @@
    "thumb": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/972861360_18665463808046154_3320652943029530431_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=A3tr0X4m_FEQ7kNvwHaYFzt&_nc_oc=AdquosLcscc7N_P1b-VquZmaDz-t0yCJdCdzY6dCTZJ_SVkc4MMGYU-xSyhUW0BOJGs&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=oHGbJpjV9aP6rCg2kLI-lw&_nc_ct=FQQlFBUKLDwVChUKAAAA&oh=00_AQY7yn3mVgt1MlM6GwQ2PJ4AtHtnR28gxWhqsIa6tKkgCg&oe=6B3C8717",
    "tier": "Major",
    "timestamp": "2026-12-30T20:51:34+0000",
-   "value": 2088,
+   "value": 2092,
    "views": null
   },
   "18357772672271395": {
@@ -310833,15 +310833,15 @@
    "views": 6126
   },
   "18367575967223266": {
-   "age_days": 2.3,
+   "age_days": 2.4,
    "baseline": 1019,
    "caption": "\ud83d\udea8Resort Update\ud83d\udea8 El Ni\u00f1o is showing up in a big way this week, with noaa issuing a blizzard warning and opensnow forecasting over 5 FEET of snow through Friday.   Operations will be impacted with a ful",
    "comments": 37,
    "first_seen": "2026-12-29 21:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
-   "likes": 1190,
+   "last_seen": "2027-01-01 05:23 UTC",
+   "likes": 1191,
    "media_id": "18367575967223266",
    "media_type": "FEED",
    "metric": "likes",
@@ -310852,7 +310852,7 @@
    "state_prov": "CA",
    "tier": "Major",
    "timestamp": "2026-12-29T20:01:35+0000",
-   "value": 1190,
+   "value": 1191,
    "views": null
   },
   "18367709755247841": {
@@ -332067,13 +332067,13 @@
   },
   "18649390192062295": {
    "age_days": 6.5,
-   "baseline": 1053,
+   "baseline": 1054,
    "caption": "Merry Christmas! \ud83c\udf84 It\u2019s a snow day with 6 inches of fresh pow and more on the way. Come get your turns! \u2744",
    "comments": 9,
    "first_seen": "2026-12-25 18:23 UTC",
-   "followers": 80136,
+   "followers": 80146,
    "handle": "sierra_at_tahoe",
-   "last_seen": "2027-01-01 04:23 UTC",
+   "last_seen": "2027-01-01 05:23 UTC",
    "likes": 1019,
    "media_id": "18649390192062295",
    "media_type": "FEED",
